@@ -33,8 +33,6 @@ function HighlightText({ text }: { text: string }) {
   );
 }
 
-const badges = ["Grant-Backed", "GEC Idukki"];
-
 const timelineItems = [
   { label: "GRANT-BACKED [[HARDWARE LABS]]", side: "right" as const },
   { label: "[[AUTONOMOUS]] ARENA & LIVE TRIALS", side: "left" as const },
@@ -167,7 +165,7 @@ export default function HighlightsSection() {
           initial={{ opacity: 0, y: -30 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: -30 }}
           transition={{ duration: 0.7, ease: "easeOut" }}
-          className="text-[#EBF2EE] mb-6 leading-none font-robox font-extralight text-center "
+          className="text-[#EBF2EE] mb-32 sm:mb-40 leading-none font-robox font-extralight text-center "
           style={{
             fontSize: "clamp(20px, 11vw, 90px)",
             letterSpacing: "-0.01em",
@@ -175,26 +173,6 @@ export default function HighlightsSection() {
         >
           HIGHLIGHTS
         </motion.h2>
-
-        <motion.div
-          initial={{ opacity: 0, y: 16 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="flex flex-wrap gap-6 mb-16 sm:mb-24 justify-center"
-        >
-          {badges.map((badge) => (
-            <span
-              key={badge}
-              className="border border-[#EC1D24]/45 bg-[#EC1D24]/12 text-[#EC1D24] px-4 py-1.5 font-motivate font-bold"
-              style={{
-                fontSize: "clamp(14px, 3vw, 25px)",
-                letterSpacing: "0.05em",
-              }}
-            >
-              {badge}
-            </span>
-          ))}
-        </motion.div>
 
         <div className="relative">
           <div
