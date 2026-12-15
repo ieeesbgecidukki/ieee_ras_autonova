@@ -34,14 +34,14 @@ function HighlightText({ text }: { text: string }) {
 }
 
 const timelineItems = [
-  { label: "GRANT-BACKED [[HARDWARE LABS]]", side: "right" as const },
-  { label: "[[AUTONOMOUS]] ARENA & LIVE TRIALS", side: "left" as const },
+  { label: "5 HANDS-ON [[TECHNICAL WORKSHOPS]]", side: "right" as const },
+  { label: "[[DUAL-COHORT]] ROTATION LABS", side: "left" as const },
   {
-    label: "INDUSTRY & [[RESEARCH]]\nTECHNICAL [[MENTORSHIP]]",
+    label: "EXPERT TALK [[& MUSICAL EVENING]]",
     side: "right" as const,
   },
   {
-    label: "IEEE GLOBAL NETWORK & [[CERTIFICATION]]",
+    label: "COMMUNITY [[OUTREACH]]",
     side: "left" as const,
   },
 ];
