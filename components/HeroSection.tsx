@@ -10,7 +10,7 @@ export default function HeroSection() {
       className="min-h-screen bg-[#080D0A] flex flex-col items-center justify-between pt-16 pb-16 px-6 sm:px-10 lg:px-16"
       style={{
         backgroundImage:
-          "radial-gradient(circle at 50% 30%, rgba(46, 125, 50, 0.22), rgba(236, 29, 36, 0.08) 45%, #080D0A 80%)",
+          "radial-gradient(circle at 50% 45%, rgba(46, 125, 50, 0.22), #080D0A 75%)",
       }}
     >
       <div className="w-full max-w-6xl pt-16 flex justify-between items-center gap-4">
