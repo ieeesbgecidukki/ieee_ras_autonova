@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "HeatRobox";
+  src: url("/fonts/heat-robox.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Motivate";
+  src: url("/fonts/motivate.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@theme inline {
+  --font-robox: "HeatRobox", sans-serif;
+  --font-motivate: "Motivate", sans-serif;
+  --font-sans: var(--font-geist-sans), "Geist", "Geist Fallback", sans-serif;
+  --font-mono: var(--font-geist-mono), "Geist Mono", "Geist Mono Fallback", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+}
