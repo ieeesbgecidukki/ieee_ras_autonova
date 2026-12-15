@@ -80,3 +80,120 @@ body {
   background-position: 0 0, 0 0;
   background-repeat: no-repeat;
 }
+
+.sensor-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(
+      var(--sensor-cursor-x, -100px),
+      var(--sensor-cursor-y, -100px),
+      0
+    )
+    translate(-50%, -50%);
+  transition: opacity 160ms ease;
+}
+
+.sensor-cursor[data-visible="true"] {
+  opacity: 1;
+}
+
+.sensor-cursor__ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 34px;
+  height: 34px;
+  overflow: hidden;
+  border: 1px solid rgba(56, 158, 68, 0.72);
+  border-radius: 50%;
+  box-shadow: 0 0 16px rgba(56, 158, 68, 0.16);
+  transform: translate(-50%, -50%);
+  animation: sensor-cursor-breathe 2.8s ease-in-out infinite;
+  transition:
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.sensor-cursor__ring::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(
+    115deg,
+    transparent 30%,
+    rgba(235, 242, 238, 0.82) 48%,
+    rgba(56, 158, 68, 0.72) 54%,
+    transparent 72%
+  );
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-120%) rotate(18deg);
+}
+
+.sensor-cursor__dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: var(--accent-crimson);
+  box-shadow: 0 0 9px rgba(236, 29, 36, 0.72);
+  transform: translate(-50%, -50%);
+}
+
+.sensor-cursor[data-hover="true"] .sensor-cursor__ring {
+  border-color: var(--accent-crimson);
+  box-shadow:
+    0 0 16px rgba(56, 158, 68, 0.2),
+    0 0 22px rgba(236, 29, 36, 0.18);
+  transform: translate(-50%, -50%) scale(1.4);
+  animation: none;
+}
+
+.sensor-cursor[data-hover="true"] .sensor-cursor__ring::after {
+  animation: sensor-cursor-reflection 760ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes sensor-cursor-breathe {
+  0%,
+  100% {
+    box-shadow: 0 0 12px rgba(56, 158, 68, 0.12);
+    transform: translate(-50%, -50%) scale(0.94);
+  }
+
+  50% {
+    box-shadow: 0 0 19px rgba(56, 158, 68, 0.3);
+    transform: translate(-50%, -50%) scale(1.07);
+  }
+}
+
+@keyframes sensor-cursor-reflection {
+  0% {
+    opacity: 0;
+    transform: translateX(-120%) rotate(18deg);
+  }
+
+  25% {
+    opacity: 0.9;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateX(120%) rotate(18deg);
+  }
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .sensor-cursor {
+    display: none;
+  }
+}
