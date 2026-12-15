@@ -91,8 +91,8 @@ export default function TicketsSection() {
                 <span className="text-[#8FA396] block uppercase font-bold">
                   ADMISSION TYPE
                 </span>
-                <span className="text-[#389E44] block font-bold uppercase flex items-center gap-1">
-                  <Zap className="w-3.5 h-3.5 text-[#389E44] animate-pulse" />
+                <span className="text-[#EC1D24] block font-bold uppercase flex items-center gap-1">
+                  <Zap className="w-3.5 h-3.5 text-[#EC1D24] animate-pulse" />
                   ALL-ACCESS PASS
                 </span>
               </div>
@@ -104,7 +104,7 @@ export default function TicketsSection() {
               <span className="text-[8px] text-[#8FA396] tracking-widest block uppercase font-bold">
                 STUB IDENTIFIER
               </span>
-              <span className="text-[#C8B88A] text-[10px] font-bold tracking-widest block">
+              <span className="text-[#EC1D24] text-[10px] font-bold tracking-widest block">
                 TKT-ANV-2026-GECI
               </span>
             </div>

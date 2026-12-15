@@ -262,10 +262,10 @@ const EventsSection = memo(function EventsSection() {
                       )}
                       <div className="absolute inset-0 bg-gradient-to-t from-[#111C15] via-[#080D0A]/35 to-transparent" />
                       <span
-                        className={`absolute top-4 left-4 text-[9px] tracking-[0.25em] uppercase z-10 px-2 py-0.5 bg-[#080D0A]/80 border ${
+                        className={`absolute top-4 left-4 text-[9px] tracking-[0.25em] uppercase z-10 px-2 py-0.5 border ${
                           isPrizePool
-                            ? "text-[#C8B88A] border-[#C8B88A]/45"
-                            : "text-[#8C9BA5] border-[#8C9BA5]/35"
+                            ? "bg-[#EC1D24] text-[#EBF2EE] border-[#EC1D24] font-bold"
+                            : "bg-[#080D0A]/80 text-[#8C9BA5] border-[#8C9BA5]/35"
                         }`}
                       >
                         {item.sub}
@@ -280,7 +280,7 @@ const EventsSection = memo(function EventsSection() {
                         <span
                           className={
                             isPrizePool
-                              ? "text-[#C8B88A] font-bold"
+                              ? "px-2 py-0.5 bg-[#EC1D24]/12 border border-[#EC1D24]/45 text-[#EC1D24] font-bold"
                               : "text-[#8FA396]"
                           }
                         >
@@ -334,7 +334,7 @@ const EventsSection = memo(function EventsSection() {
                 <span
                   className={`flex items-center gap-1 ${
                     selectedEvent.time.includes("Pool")
-                      ? "text-[#C8B88A] font-bold"
+                      ? "px-2 py-0.5 bg-[#EC1D24]/12 border border-[#EC1D24]/45 text-[#EC1D24] font-bold"
                       : "text-[#EBF2EE]"
                   }`}
                 >

@@ -185,7 +185,7 @@ export default function HighlightsSection() {
           {badges.map((badge) => (
             <span
               key={badge}
-              className="doom-armor-card text-[#C8B88A] px-4 py-1.5 font-motivate"
+              className="border border-[#EC1D24]/45 bg-[#EC1D24]/12 text-[#EC1D24] px-4 py-1.5 font-motivate font-bold"
               style={{
                 fontSize: "clamp(14px, 3vw, 25px)",
                 letterSpacing: "0.05em",

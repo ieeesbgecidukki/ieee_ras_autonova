@@ -74,10 +74,21 @@ const RegistrationSection = memo(function RegistrationSection() {
 
               <div className="p-6 sm:p-8 flex flex-col justify-between border-b md:border-b-0 md:border-r border-dashed border-[#8C9BA5]/50 relative z-10 flex-1">
                 <div className="space-y-1">
-                  <span className="inline-flex items-center gap-2 text-[8px] tracking-[0.25em] text-[#8FA396] uppercase group-hover:text-[#389E44] transition-colors">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#389E44] shadow-[0_0_8px_rgba(56,158,68,0.8)]" />
-                    {pass.tagline}
-                  </span>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="inline-flex items-center gap-2 text-[8px] tracking-[0.25em] text-[#8FA396] uppercase group-hover:text-[#EBF2EE] transition-colors">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#EC1D24] animate-pulse shadow-[0_0_8px_rgba(236,29,36,0.85)]" />
+                      {pass.tagline}
+                    </span>
+                    <span
+                      className={`text-[8px] tracking-[0.2em] uppercase font-bold px-1.5 py-0.5 ${
+                        index === 0
+                          ? "bg-[#EC1D24] text-[#EBF2EE]"
+                          : "bg-[#EC1D24]/12 border border-[#EC1D24]/45 text-[#EC1D24]"
+                      }`}
+                    >
+                      {index === 0 ? "RECOMMENDED" : "LIMITED SLOTS"}
+                    </span>
+                  </div>
                   <h3 className="text-[#EBF2EE] font-robox text-2xl sm:text-3xl tracking-widest uppercase">
                     {pass.name}
                   </h3>
@@ -112,7 +123,7 @@ const RegistrationSection = memo(function RegistrationSection() {
                       />
                     ))}
                   </div>
-                  <span className="text-[8px] text-[#C8B88A] tracking-[0.3em]">
+                  <span className="text-[8px] text-[#EC1D24] font-bold tracking-[0.3em]">
                     {pass.serial}
                   </span>
                 </div>

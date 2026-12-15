@@ -10,14 +10,14 @@ export default function HeroSection() {
       className="min-h-screen bg-[#080D0A] flex flex-col items-center justify-between pt-16 pb-16 px-6 sm:px-10 lg:px-16"
       style={{
         backgroundImage:
-          "radial-gradient(circle at 50% 30%, rgba(46, 125, 50, 0.22), rgba(200, 184, 138, 0.06) 45%, #080D0A 80%)",
+          "radial-gradient(circle at 50% 30%, rgba(46, 125, 50, 0.22), rgba(236, 29, 36, 0.08) 45%, #080D0A 80%)",
       }}
     >
-      <div className="w-full max-w-6xl pt-16 flex justify-between items-start gap-4">
+      <div className="w-full max-w-6xl pt-16 flex justify-between items-center gap-4">
         <span className="text-[#8FA396] text-xs sm:text-sm lg:text-base tracking-[0.2em] uppercase font-motivate">
           Supported by IEEE RAS
         </span>
-        <span className="text-[#C8B88A] text-xs sm:text-sm lg:text-base tracking-[0.2em] uppercase font-motivate text-right">
+        <span className="bg-[#EC1D24] border border-[#EC1D24] text-[#EBF2EE] text-xs sm:text-sm lg:text-base font-bold tracking-[0.2em] uppercase font-motivate px-2.5 py-0.5 text-right">
           Chapter Initiative Grant
         </span>
       </div>
@@ -77,7 +77,7 @@ export default function HeroSection() {
         >
           <span>By IEEE</span>
           <span
-            className="border border-[#8C9BA5]/70 bg-[#111C15]/80 text-[#C8B88A] px-1.5 py-0.5"
+            className="border border-[#EC1D24]/45 bg-[#EC1D24]/12 text-[#EC1D24] font-bold px-1.5 py-0.5"
             style={{ fontSize: "inherit", lineHeight: 1 }}
           >
             RAS

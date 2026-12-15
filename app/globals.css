@@ -22,7 +22,10 @@
   --accent-emerald-hover: #2E7D32;
   --accent-emerald-glow: rgba(56, 158, 68, 0.25);
   --accent-steel: #8C9BA5;
-  --accent-brass: #C8B88A;
+  --accent-crimson: #EC1D24;
+  --accent-crimson-hover: #B8141A;
+  --accent-crimson-soft: rgba(236, 29, 36, 0.12);
+  --border-crimson: rgba(236, 29, 36, 0.45);
   --text-primary: #EBF2EE;
   --text-secondary: #8FA396;
   --border-armor: #26382D;

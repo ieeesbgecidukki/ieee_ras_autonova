@@ -213,10 +213,10 @@ const GallerySection = memo(function GallerySection() {
                 />
                 {isCenter && (
                   <>
-                    <div className="absolute top-2 left-2 w-4 h-4 border-t-2 border-l-2 border-[#C8B88A]/85 z-20 pointer-events-none" />
-                    <div className="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-[#C8B88A]/85 z-20 pointer-events-none" />
-                    <div className="absolute bottom-2 left-2 w-4 h-4 border-b-2 border-l-2 border-[#C8B88A]/85 z-20 pointer-events-none" />
-                    <div className="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-[#C8B88A]/85 z-20 pointer-events-none" />
+                    <div className="absolute top-2 left-2 w-4 h-4 border-t-2 border-l-2 border-[#EC1D24]/85 z-20 pointer-events-none" />
+                    <div className="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-[#EC1D24]/85 z-20 pointer-events-none" />
+                    <div className="absolute bottom-2 left-2 w-4 h-4 border-b-2 border-l-2 border-[#EC1D24]/85 z-20 pointer-events-none" />
+                    <div className="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-[#EC1D24]/85 z-20 pointer-events-none" />
                     <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(56,158,68,0)_95%,rgba(56,158,68,0.1)_98%,rgba(56,158,68,0)_100%)] bg-[length:100%_20px] pointer-events-none animate-scanline" />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#080D0A]/75 via-transparent to-transparent pointer-events-none" />
                   </>
