@@ -33,16 +33,19 @@ function HighlightText({ text }: { text: string }) {
   );
 }
 
-const badges = ["2nd Edition", "2 Prime Days"];
+const badges = ["Grant-Backed", "GEC Idukki"];
 
 const timelineItems = [
-  { label: "TECHNICAL [[WORKSHOPS]]", side: "right" as const },
-  { label: "PREMIUM [[TALK]] SESSIONS", side: "left" as const },
+  { label: "GRANT-BACKED [[HARDWARE LABS]]", side: "right" as const },
+  { label: "[[AUTONOMOUS]] ARENA & LIVE TRIALS", side: "left" as const },
   {
-    label: "[[LINE]] AND [[MAZE]]\nFOLLOWER [[COMPETITIONS]]",
+    label: "INDUSTRY & [[RESEARCH]]\nTECHNICAL [[MENTORSHIP]]",
     side: "right" as const,
   },
-  { label: "DISTINGUISHED [[LECTURE]]  PROGRAM", side: "left" as const },
+  {
+    label: "IEEE GLOBAL NETWORK & [[CERTIFICATION]]",
+    side: "left" as const,
+  },
 ];
 
 function TimelineItem({
@@ -199,7 +202,7 @@ export default function HighlightsSection() {
             aria-hidden="true"
           >
             <Image
-              src="/images/PrimewhiteLogo.png"
+              src="/images/autonova-watermark.png"
               alt=""
               width={480}
               height={480}

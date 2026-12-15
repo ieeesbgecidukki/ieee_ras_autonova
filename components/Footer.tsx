@@ -2,12 +2,30 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Phone, X } from "lucide-react";
+import { Globe, Mail, X } from "lucide-react";
 
 const contacts = [
-  { name: "Adithyan V", phone: "+91 8301962849", raw: "8301962849" },
-  { name: "Sreehari M", phone: "+91 81298 87185", raw: "8129887185" },
-  { name: "Manikandan", phone: "+91 97784 07195", raw: "9778407195" },
+  {
+    name: "IEEE RAS SBC GECI",
+    detail: "ieee-ras-sbc-geci.vercel.app",
+    href: "https://ieee-ras-sbc-geci.vercel.app/",
+    external: true,
+    icon: "globe",
+  },
+  {
+    name: "IEEE SB GEC Idukki",
+    detail: "ieeesbgecidukki.org",
+    href: "https://www.ieeesbgecidukki.org/",
+    external: true,
+    icon: "globe",
+  },
+  {
+    name: "Chapter Desk Email",
+    detail: "ieeesb@gecidukki.ac.in",
+    href: "mailto:ieeesb@gecidukki.ac.in",
+    external: false,
+    icon: "mail",
+  },
 ];
 
 export default function Footer() {
@@ -37,10 +55,12 @@ export default function Footer() {
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
             <div className="space-y-4 font-robox">
               <h3 className="text-[#EBF2EE] font-bold text-lg uppercase tracking-widest">
-                PRIM.E
+                AUTONOVA
               </h3>
               <p className="text-[#8FA396] text-sm font-sans">
-                A robotics and automation conclave by IEEE RAS SBC GECT
+                Robotics &amp; autonomous systems conclave by IEEE RAS SBC GECI
+                &amp; IEEE SB GEC Idukki, supported by the IEEE RAS Chapter
+                Initiative Grant.
               </p>
             </div>
 
@@ -99,12 +119,22 @@ export default function Footer() {
               <ul className="space-y-2">
                 <li>
                   <a
-                    href="https://www.ieee.gectcr.ac.in/"
+                    href="https://ieee-ras-sbc-geci.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
                   >
-                    IEEE SB GECT
+                    IEEE RAS SBC GECI
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.ieeesbgecidukki.org/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
+                  >
+                    IEEE SB GEC Idukki
                   </a>
                 </li>
                 <li>
@@ -117,16 +147,6 @@ export default function Footer() {
                     IEEE RAS Kerala Chapter
                   </a>
                 </li>
-                <li>
-                  <a
-                    href="https://gectcr.ac.in/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
-                  >
-                    GEC Thrissur
-                  </a>
-                </li>
               </ul>
             </div>
 
@@ -137,36 +157,42 @@ export default function Footer() {
               <ul className="space-y-2">
                 <li>
                   <a
-                    href="https://chat.whatsapp.com/Cte9cjphGKy1qjmNchj631"
+                    href="https://ieee-ras-sbc-geci.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
                   >
-                    Whatsapp
+                    RAS GECI Portal
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://www.instagram.com/ieeerassbcgectcr"
+                    href="https://www.ieeesbgecidukki.org/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
                   >
-                    Instagram
+                    IEEE SB GECI Web
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://www.linkedin.com/company/ieee-sb-gect/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
+                    href="mailto:ieeesb@gecidukki.ac.in"
+                    className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm tracking-wider"
                   >
-                    LinkedIn
+                    ieeesb@gecidukki.ac.in
                   </a>
                 </li>
               </ul>
             </div>
+          </div>
+
+          <div className="pt-8 border-t border-[#26382D] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8FA396] tracking-wider uppercase">
+            <span>
+              © 2026 AUTONOVA • Organized by IEEE RAS SBC GECI &amp; IEEE SB GEC
+              Idukki
+            </span>
+            <span>Government Engineering College, Idukki</span>
           </div>
         </div>
       </footer>
@@ -214,19 +240,25 @@ export default function Footer() {
                 {contacts.map((contact, idx) => (
                   <a
                     key={idx}
-                    href={`tel:+91${contact.raw}`}
+                    href={contact.href}
+                    target={contact.external ? "_blank" : undefined}
+                    rel={contact.external ? "noopener noreferrer" : undefined}
                     className="flex items-center justify-between p-4 doom-armor-card hover:bg-[#1B2B21] hover:border-[#389E44] transition-all duration-300 group cursor-pointer"
                   >
                     <div>
                       <span className="block text-sm uppercase tracking-widest font-bold text-[#EBF2EE] mb-1">
                         {contact.name}
                       </span>
-                      <span className="block text-[10px] uppercase tracking-widest text-[#8FA396]">
-                        {contact.phone}
+                      <span className="block text-[10px] tracking-widest text-[#8FA396]">
+                        {contact.detail}
                       </span>
                     </div>
                     <div className="w-8 h-8 rounded-full border border-[#8C9BA5]/50 text-[#EBF2EE] flex items-center justify-center group-hover:bg-[#389E44] group-hover:border-[#389E44] group-hover:text-[#080D0A] transition-colors duration-300">
-                      <Phone className="w-3.5 h-3.5" />
+                      {contact.icon === "mail" ? (
+                        <Mail className="w-3.5 h-3.5" />
+                      ) : (
+                        <Globe className="w-3.5 h-3.5" />
+                      )}
                     </div>
                   </a>
                 ))}

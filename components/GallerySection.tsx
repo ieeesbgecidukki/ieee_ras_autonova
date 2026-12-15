@@ -45,7 +45,7 @@ const fallbackPhotos: GalleryPhoto[] = [
 ];
 
 const logos = [
-  { src: "/images/SB_LOGO.png", alt: "IEEE SB GECT" },
+  { src: "/images/SB_LOGO.png", alt: "IEEE SB GEC Idukki" },
   { src: "/images/RAS KERALA WHITE 1.png", alt: "IEEE RAS Kerala Chapter" },
   {
     src: "/images/IEEE RAS white.png",
@@ -117,7 +117,7 @@ const GallerySection = memo(function GallerySection() {
             ref={titleRef}
             className="text-[#EBF2EE] text-4xl sm:text-6xl md:text-8xl font-extralight tracking-tight font-robox uppercase"
           >
-            PRIM.E GALLERY
+            AUTONOVA GALLERY
           </h2>
         </div>
 

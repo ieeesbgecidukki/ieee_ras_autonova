@@ -5,9 +5,27 @@ import Image from "next/image";
 import { motion, useInView } from "framer-motion";
 
 const passes = [
-  { name: "IEEE RAS PASS", price: "₹300", tagline: "CONCLAVE ENTRY SLIP" },
-  { name: "IEEE PASS", price: "₹350", tagline: "CONCLAVE ENTRY SLIP" },
-  { name: "NON IEEE PASS", price: "₹400", tagline: "CONCLAVE ENTRY SLIP" },
+  {
+    name: "IEEE RAS MEMBER PASS",
+    price: "₹300",
+    tagline: "GEC IDUKKI • PAINAVU, KERALA",
+    benefits: "Grant-subsidized lab kits, arena entry & IEEE RAS credentials",
+    serial: "ANV-GECI-0001",
+  },
+  {
+    name: "IEEE MEMBER PASS",
+    price: "₹350",
+    tagline: "GEC IDUKKI • PAINAVU, KERALA",
+    benefits: "Hands-on technical labs, keynotes & IEEE SB GECI certification",
+    serial: "ANV-GECI-0002",
+  },
+  {
+    name: "OPEN / NON-IEEE PASS",
+    price: "₹400",
+    tagline: "GEC IDUKKI • PAINAVU, KERALA",
+    benefits: "Full conclave access to labs, autonomous arena & showcases",
+    serial: "ANV-GECI-0003",
+  },
 ];
 
 const RegistrationSection = memo(function RegistrationSection() {
@@ -47,7 +65,7 @@ const RegistrationSection = memo(function RegistrationSection() {
             >
               <div className="absolute right-[28%] top-1/2 -translate-y-1/2 opacity-[0.04] group-hover:opacity-[0.08] transition-opacity duration-500 z-0 select-none pointer-events-none w-32 h-32">
                 <Image
-                  src="/images/PrimewhiteLogo.png"
+                  src="/images/autonova-watermark.png"
                   alt="Watermark"
                   fill
                   className="object-contain"
@@ -63,6 +81,9 @@ const RegistrationSection = memo(function RegistrationSection() {
                   <h3 className="text-[#EBF2EE] font-robox text-2xl sm:text-3xl tracking-widest uppercase">
                     {pass.name}
                   </h3>
+                  <p className="text-xs text-[#8FA396] tracking-wide pt-1">
+                    {pass.benefits}
+                  </p>
                 </div>
 
                 <div className="flex items-baseline gap-2 mt-8">
@@ -70,7 +91,7 @@ const RegistrationSection = memo(function RegistrationSection() {
                     {pass.price}
                   </span>
                   <span className="text-[9px] text-[#8FA396] tracking-wider">
-                    / TAX INCLUDED
+                    / GRANT-SUBSIDIZED
                   </span>
                 </div>
               </div>
@@ -92,21 +113,21 @@ const RegistrationSection = memo(function RegistrationSection() {
                     ))}
                   </div>
                   <span className="text-[8px] text-[#C8B88A] tracking-[0.3em]">
-                    PASS-0{index + 1}-RAS
+                    {pass.serial}
                   </span>
                 </div>
 
                 <button
                   onClick={() =>
                     window.open(
-                      "https://org.makemypass.com/web/ieee-ras-sb-gect",
+                      "https://ieee-ras-sbc-geci.vercel.app/",
                       "_blank",
                       "noopener,noreferrer"
                     )
                   }
                   className="w-full doom-cta font-robox text-[10px] tracking-[0.2em] font-bold py-3 uppercase cursor-pointer rounded-none"
                 >
-                  GET PASS
+                  CLAIM EVENT PASS
                 </button>
               </div>
             </motion.div>

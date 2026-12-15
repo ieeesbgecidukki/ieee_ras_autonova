@@ -26,64 +26,64 @@ const eventCategories: EventCategory[] = [
     title: "WORKSHOPS",
     items: [
       {
-        title: "STM - 32 Workshop",
+        title: "STM32 Embedded Control Lab",
         sub: "Workshop 01",
         time: "1 Day",
         image: "/images/Workshop1.jpg",
         description:
-          "Not just theory. Pure hands-on.\n\nMaster STM32 with a full-day immersive workshop \nPRIM.E Chapter II\nFrom basics to building a real-time alarm system — all in one day. [Will be conducted as a team of 5]\n\n📅 July 11\n⚠️ Only 50 seats available",
+          "Engineer real-time firmware directly on ARM Cortex-M microcontrollers at AUTONOVA.\n\nFrom bare-metal peripheral configuration to hardware interrupt scheduling, teams of 5 will prototype and deploy a live sensor-triggered alert system within a single intensive lab day at Government Engineering College, Idukki.\n\n• Track Focus: STM32 Firmware & Interrupt Architecture\n• Format: Guided Team Prototyping (Teams of 5)\n• Capacity: 50 Seats | IEEE RAS Grant-Subsidized Kits",
         syllabus: [],
-        link: "https://makemypass.com/event/stm-32",
+        link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
       {
-        title: "ROS Hands-On",
+        title: "ROS & Autonomous Drone Simulation",
         sub: "Workshop 02",
         time: "1 Day",
         image: "/images/Workshop2.jpg",
         description:
-          "PRIM.E Chapter II by IEEE RAS SBC GECT presents\nFull Day ROS Hands-On Workshop\n\n🛠️ Project on: From Theory to Drone Simulation\n💻 Tools/Technologies: Simulation using Gazebo & PX4\n🎙️ Session Handled By: Aelvynor\n\n📅 Date: July 12th 2026\n⏰ Time: 9 am to 5 pm\n📍 Venue: Government Engineering College Thrissur \n\n🎟️ Registration Fee:\n• RAS Members – ₹ 300\n• IEEE Members – ₹ 350\n• Non-IEEE – ₹ 400\n\n👥 Limited to 50 Seats",
+          "Bridge control theory and aerial autonomy inside a full-stack Robot Operating System (ROS) simulation pipeline.\n\nHosted by IEEE RAS SBC GECI at AUTONOVA, participants build autonomous waypoint missions and flight-stack behaviors using Gazebo and PX4.\n\n• Stack: ROS, Gazebo Physics & PX4 Autopilot\n• Venue: Government Engineering College, Idukki\n• Pass Tiers: RAS ₹300 | IEEE ₹350 | Open ₹400\n• Capacity: 50 Seats",
         syllabus: [],
-        link: "https://makemypass.com/event/ros",
+        link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
       {
-        title: "ESP32 Hands-On",
+        title: "ESP32 Telemetry & Edge IoT",
         sub: "Workshop 03",
         time: "1 Day",
         image: "/images/Workshop3.jpeg",
         description:
-          "PRIM.E Chapter II by IEEE RAS SBC GECT presents\nFull Day ESP32 Hands-On Workshop\n\n🛠️ Project on: IOT Weather System with Live Web Dashboard and Telegram bot [Will be conducted as a team of 5]\n💻 Tools/Technologies: ESP32\n🎙️ Session Handled By: Aelvynor\n\n📅 Date: July 11th 2026\n⏰ Time: 9 am to 5 pm\n📍 Venue: Government Engineering College Thrissur \n\n🎟️ Registration Fee:\n• RAS Members – ₹ 300\n• IEEE Members – ₹ 350\n• Non-IEEE – ₹ 400\n\n👥 Limited to 50 Seats",
+          "Architect low-latency wireless sensor nodes and remote telemetry dashboards powered by ESP32 microcontrollers.\n\nWorking in squads of 5, builders wire environmental sensors to an embedded HTTP telemetry dashboard with automated messaging alerts.\n\n• Hardware: Dual-Core ESP32 & Telemetry Sensors\n• Venue: Government Engineering College, Idukki\n• Pass Tiers: RAS ₹300 | IEEE ₹350 | Open ₹400\n• Capacity: 50 Seats",
         syllabus: [],
-        link: "https://makemypass.com/event/esp-32",
+        link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
       {
-        title: "Raspberry Pi Hands-On",
+        title: "Raspberry Pi Pico W Hardware Matrix",
         sub: "Workshop 04",
         time: "1 Day",
         image: "/images/Workshop4.jpeg",
         description:
-          "PRIM.E Chapter II by IEEE RAS SBC GECT presents\nFull Day Raspberry Pi Hands-On Workshop\n\n🛠️ Project on: Wi-Fi Controlled LED cube [Will be conducted as a team of 5]\n💻 Tools/Technologies: Raspberry Pi Pico W\n🎙️ Session Handled By: Aelvynor\n\n📅 Date: July 11th 2026\n⏰ Time: 9 am to 5 pm\n📍 Venue: Government Engineering College Thrissur \n\n🎟️ Registration Fee:\n• RAS Members – ₹ 300\n• IEEE Members – ₹ 350\n• Non-IEEE – ₹ 400\n\n👥 Limited to 50 Seats",
+          "Combine wireless networking with synchronized hardware actuation using the Raspberry Pi Pico W.\n\nDuring this AUTONOVA hands-on lab, teams assemble, multiplex, and wirelessly drive a custom programmable LED matrix from web-based controls.\n\n• Platform: Raspberry Pi Pico W & GPIO Multiplexing\n• Venue: Government Engineering College, Idukki\n• Pass Tiers: RAS ₹300 | IEEE ₹350 | Open ₹400\n• Capacity: 50 Seats",
         syllabus: [],
-        link: "https://makemypass.com/event/raspberry-pi",
+        link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
       {
-        title: "Computer Vision Modelling Hands-On",
+        title: "Computer Vision & Spatial Perception",
         sub: "Workshop 05",
         time: "1 Day",
         image: "/images/Workshop5.jpg",
         description:
-          "PRIM.E Chapter II by IEEE RAS SBC GECT presents\nFull Day Computer Vision Modelling Hands-On Workshop\n\n🛠️ Project on: Visual Intelligence with Python\n🎙️ Session Handled By: IEEE Computer Science Society  and Women in Engineering\n\n📅 Date: July 12th 2026\n⏰ Time: 9 am to 5 pm\n📍 Venue: Government Engineering College Thrissur \n\n🎟️ Registration Fee:\n• RAS Members – ₹ 300\n• IEEE Members – ₹ 350\n• Non-IEEE – ₹ 400\n\n👥 Limited to 50 Seats",
+          "Equip autonomous machines to interpret live visual streams through modern Python computer vision pipelines.\n\nFrom feature extraction to real-time object tracking, gain practical perception skills tailored for competition robots and autonomous navigation.\n\n• Stack: Python Vision Pipelines & Real-Time Tracking\n• Venue: Government Engineering College, Idukki\n• Pass Tiers: RAS ₹300 | IEEE ₹350 | Open ₹400\n• Capacity: 50 Seats",
         syllabus: [],
-        link: "https://makemypass.com/event/computer-vision",
+        link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
       {
-        title: "Rehabilitation Robotics Hands-On",
+        title: "Rehabilitation & Assistive Robotics",
         sub: "Workshop 06",
         time: "1 Day",
         image: "/images/Workshop6.jpg",
         description:
-          "PRIM.E Chapter II by IEEE RAS SBC GECT presents\nFull Day Rehabilitation Robotics Hands-On Workshop\n\n🎙️ Session Handled By: IEEE Power and Energy Society\n\n📅 Date: July 12th 2026\n⏰ Time: 9 am to 5 pm\n📍 Venue: Government Engineering College Thrissur \n\n🎟️ Registration Fee:\n• RAS Members – ₹ 300\n• IEEE Members – ₹ 350\n• Non-IEEE – ₹ 400\n\n👥 Limited to 50 Seats",
+          "Explore biomechatronics, wearable actuation, and human-centered robotic design for healthcare and rehabilitation.\n\nHosted at AUTONOVA under IEEE RAS SBC GECI, this session examines sensor feedback loops and safe actuator control for assistive robotics.\n\n• Focus: Biomechatronics, Sensing & Assistive Actuation\n• Venue: Government Engineering College, Idukki\n• Pass Tiers: RAS ₹300 | IEEE ₹350 | Open ₹400\n• Capacity: 50 Seats",
         syllabus: [],
-        link: "https://makemypass.com/event/rehab-robotics",
+        link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
     ],
   },
@@ -91,14 +91,14 @@ const eventCategories: EventCategory[] = [
     title: "DISTINGUISHED LECTURE PROGRAM",
     items: [
       {
-        title: "DISTINGUISHED LECTURE ",
+        title: "Space Robotics & Autonomy Keynote",
         sub: "Session 01",
         time: "1 Hour",
         image: "/images/DLP.jpg",
         description:
-          "PRIM.E Chapter II by IEEE RAS SBC GECT presents\nDistinguished Lecturer Program\n\n🎙️ Talk on: Recent Advances in Space Robotics and Automation Systems\n\n👩‍🏫 Speaker: Yang Gao\n🏛️ King's College London\n🏆 IEEE RAS SBC GECT is proud to have secured the IEEE RAS Distinguished Lecturer Program (DLP) Grant for 2026, bringing a globally renowned expert in space robotics to our campus.\n\n📅 Date: July 12th 2026\n⏰ Time: 1pm Onwards\n📍 Venue: Government Engineering College Thrissur \n\n🎟️ Registration Fee: ₹100\n✨ Free for IEEE Members of GECT & PRIM.E Delegates\n",
+          "An IEEE RAS Distinguished Lecturer Program (DLP) keynote hosted by IEEE RAS SBC GECI as part of AUTONOVA.\n\n🎙️ Topic: Recent Advances in Space Robotics and Autonomous Systems\n👩‍🏫 Distinguished Speaker: Prof. Yang Gao (King's College London)\n🏛️ Venue: Government Engineering College, Idukki\n\nExplore planetary rovers, resilient autonomy in extreme terrain, and global robotics research directions. Complimentary entry for GECI IEEE members and AUTONOVA pass holders (₹100 Open Entry).",
         syllabus: [],
-        link: "https://forms.gle/q8bUM4AC6k8uraLx5",
+        link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
     ],
   },
@@ -106,34 +106,34 @@ const eventCategories: EventCategory[] = [
     title: "COMPETITIONS",
     items: [
       {
-        title: "Line Follower",
+        title: "Autonomous Line Follower",
         sub: "Race 01",
         time: "INR 25,000 Pool",
         image: "/images/LineFollower.jpg",
         description:
-          "THE TRACK REMEMBERS. DO YOU?\n\nLast year, they came. They built. They conquered.\nLast year's champions set the bar.\nThink you can beat it?\nIEEE RAS SBC GECT proudly presents, as part of PRIM.E\n🏁 LINE FOLLOWER COMPETITION 2026\n\nA battle of circuits, code, and precision.\nWhere your robot doesn't just move, it thinks.\nOne line. One shot. One champion.\n\n📅 Month: July 2026\n💰 Registration Fee: ₹ 1,000 per team\n🏆 Prize Pool: ₹ 25,000\n👥 Team Size: Up to 5 members\n🔒 Limited to 30 Teams Only\n⏳ Registration Deadline: June 30, 2026\n\n📋 Guidelines: https://tinyurl.com/LineFollowerGuidelines\n\nSpots fill fast, last year's edition was a full house.\nClock's ticking. Lock your spot now.",
+          "High-speed PID control meets razor-sharp optical sensing inside the AUTONOVA Autonomous Arena at GEC Idukki.\n\nBuild an autonomous bot capable of navigating tight hairpins, intersections, and rapid elevation shifts under timed qualification runs.\n\n• Prize Pool: ₹25,000\n• Team Size: Up to 5 Builders (30 Teams Max)\n• Registration Fee: ₹1,000 per Team\n• Arena Venue: Government Engineering College, Idukki",
         syllabus: [],
-        link: "https://forms.gle/2n7pAet2d7yZZSwb7",
+        link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
       {
-        title: "Maze Solver",
+        title: "Autonomous Maze Solver",
         sub: "Race 02",
         time: "INR 25,000 Pool",
         image: "/images/MazeSolver.jpg",
         description:
-          "One wrong movement and it is over. Only the sharpest builds survive the maze. 🤖\n\nThis is not just speed, it is control and precision under pressure. Every move is a risk, every second counts, and there is no room for error.\n\nPRIM.E 2.0 presents the Maze Solver Robot Competition.\n\nFind the path. Finish first.\n\n🏆 Prize Pool: ₹ 25,000\n💸 Reg. Fee: ₹ 1000 per team\n👥 Team Size: Up to 5 members\n🚩 Slots: Limited to 30 teams\n📅 Month: July 2026\n\n📄 Guidelines: https://tinyurl.com/MazeSolGuidelines",
+          "No remote control. Pure onboard pathfinding, mapping memory, and algorithmic precision.\n\nDeploy flood-fill or wall-mapping autonomy to chart an unknown labyrinth on the first pass and sprint the shortest path in run two.\n\n• Prize Pool: ₹25,000\n• Team Size: Up to 5 Builders (30 Teams Max)\n• Registration Fee: ₹1,000 per Team\n• Arena Venue: Government Engineering College, Idukki",
         syllabus: [],
-        link: "https://forms.gle/7d46bH5a2g4TbTBX6",
+        link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
       {
-        title: "Micro controller Hackathon",
+        title: "Microcontroller Hardware Sprint",
         sub: "Race 03",
         time: "INR 11,100 Pool",
         image: "/images/Microthon.jpg",
         description:
-          "PRIM.E Chapter 2 by IEEE RAS SBC GECT presents\n⚡ Microcontroller Hackathon 2026.\n\n 🛠️ Ready to build, code, and compete? Join the ultimate embedded systems challenge where innovation meets real-time problem solving. Work across STM32, Raspberry Pi, or ESP32 platforms and develop practical hardware solutions under time pressure.\n\n🏆 Prizes:\n1st Place (STM32 Track): ₹2,000 board for each team member (₹6,000 total)\n1st Place (Raspberry Pi Track): ₹1,000 board for each team member (₹3,000 total)\n1st Place (ESP32 Track): ₹700 board for each team member (₹2,100 total)\n2nd & 3rd Place (All Tracks): 1 STM32 Bluepill Plus Board per team\n🎓 Certificates will be provided to all participants.\n\n📅 Date: July 12, 2026\n ⏰ Time: 9:00 AM (5 Hours)\n📍 Venue: Government Engineering College Thrissur\n🎟️ Registration Fee: ₹1,200 per team\n👥 Team Size: Up to 3 members\nConducted by Aelvynor LLP\n\n👨‍💻 Limited Slots:\nSTM32 Track – 10 Teams\nRaspberry Pi Track – 10 Teams\nESP32 Track – 10 Teams\n\n📘 Guidelines: https://tinyurl.com/prime-thon \n🔗 STM32 Track Registration:\n https://makemypass.com/event/stm-comp \n🔗 Raspberry Pi Track Registration:\n https://makemypass.com/event/raspberry-comp \n🔗 ESP32 Track Registration:\n https://makemypass.com/event/esp-comp \n 📲 Visit our website: https://www.primeras.live \n\n💡 Build. Compete. Win.Take home powerful hardware and real-world experience.",
+          "Five hours of intense embedded architecture, circuit debugging, and live hardware demonstration at AUTONOVA.\n\nCompete across dedicated STM32, Raspberry Pi, or ESP32 tracks to solve real-world automation challenges under clock pressure.\n\n• Hardware Prize Pool: ₹11,100 across 3 tracks\n• Track Capacity: 10 Teams per Platform (Up to 3 members/team)\n• Entry Fee: ₹1,200 per Team | 5-Hour Live Build\n• Venue: Government Engineering College, Idukki",
         syllabus: [],
-        link: "https://tinyurl.com/prime-thon",
+        link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
     ],
   },
@@ -141,14 +141,14 @@ const eventCategories: EventCategory[] = [
     title: "PRE EVENTS",
     items: [
       {
-        title: "Meet Your Alumni",
+        title: "Alumni Robotics Roundtable",
         sub: "Pre-Event 01",
         time: "1 Hour",
         image: "/images/pre1.jpg",
         description:
-          "PRIM.E Chapter II by IEEE RAS SBC GECT presents\nMeet Your Alumni\n\n🎙️ Taking the spotlight: Akhil Naseem ,From serving in execom of both IEEE and ISTE to Senior Associate at Bull\n\n📅 Date: June 22nd 2026\n⏰ Time: 8 pm to 9 pm\n📍 Mode: Online \n\n🎟️ Registration Fee:\n• GECTians – ₹ 00\n• Others – ₹ 20\n",
+          "Kick off the road to AUTONOVA with an interactive online mentoring session hosted by IEEE RAS SBC GECI & IEEE SB GEC Idukki.\n\nHear directly from GECI engineering alumni transitioning from student branch leadership into industry robotics, embedded software, and technology consulting.\n\n• Mode: Online Live Interactive Session\n• Entry: Complimentary for GECI Students | ₹20 External Attendees",
         syllabus: [],
-        link: "https://forms.gle/yh3nsbFEGDjcV7rSA",
+        link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
     ],
   },
@@ -195,7 +195,7 @@ const EventsSection = memo(function EventsSection() {
           transition={{ duration: 0.6 }}
           className="text-[#EBF2EE] text-4xl sm:text-6xl md:text-8xl font-extralight tracking-tight font-robox text-center mb-16 uppercase"
         >
-          PRIM.E EVENTS
+          AUTONOVA TRACKS
         </motion.h2>
 
         {eventCategories.map((category) => (

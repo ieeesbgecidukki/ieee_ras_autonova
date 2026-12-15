@@ -37,7 +37,7 @@ export default function TicketsSection() {
         >
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat pointer-events-none opacity-[0.05] filter brightness-[0.3] z-0"
-            style={{ backgroundImage: "url('/images/primeback.png')" }}
+            style={{ backgroundImage: "url('/images/autonova-bg.png')" }}
             aria-hidden="true"
           />
 
@@ -48,32 +48,32 @@ export default function TicketsSection() {
             <div className="flex justify-between items-start gap-4 mb-8">
               <div className="space-y-1">
                 <span className="text-[9px] sm:text-xs text-[#8FA396] tracking-[0.3em] uppercase block font-bold">
-                  IEEE RAS SBC GECT PRESENTS
+                  IEEE RAS SBC GECI PRESENTS
                 </span>
                 <div className="h-[1px] w-12 bg-[#8C9BA5]/40 mt-1" />
               </div>
               <span className="text-[9px] tracking-widest text-[#389E44] border border-[#389E44]/60 bg-[#080D0A]/60 px-2 py-0.5 uppercase font-bold">
-                CHAPTER II
+                RAS INITIATIVE GRANT
               </span>
             </div>
 
             <div className="mb-8">
-              <h3 className="text-[#EBF2EE] font-robox text-5xl sm:text-7xl font-extralight tracking-widest leading-none">
-                PRIM.E
+              <h3 className="text-[#EBF2EE] font-robox text-4xl sm:text-6xl font-extralight tracking-widest leading-none">
+                AUTONOVA
               </h3>
-              <p className="font-motivate text-[#8FA396] text-sm sm:text-base tracking-[0.3em] uppercase mt-1">
-                CHAPTER II CONCLAVE
+              <p className="font-motivate text-[#8FA396] text-sm sm:text-base tracking-[0.25em] uppercase mt-1">
+                ROBOTICS &amp; AUTONOMOUS SYSTEMS
               </p>
             </div>
 
             <div className="grid grid-cols-3 gap-4 pt-6 border-t border-[#26382D] text-[9px] sm:text-xs text-[#8FA396] tracking-wider">
               <div className="space-y-1">
                 <span className="text-[#8FA396] block uppercase font-bold">
-                  SCHEDULE DATE
+                  SCHEDULE WINDOW
                 </span>
                 <span className="text-[#EBF2EE] block font-bold uppercase flex items-center gap-1">
                   <Calendar className="w-3.5 h-3.5 text-[#8C9BA5]" />
-                  11-12 JULY
+                  2026 EDITION
                 </span>
               </div>
 
@@ -83,7 +83,7 @@ export default function TicketsSection() {
                 </span>
                 <span className="text-[#EBF2EE] block font-bold uppercase flex items-center gap-1 truncate">
                   <MapPin className="w-3.5 h-3.5 text-[#8C9BA5]" />
-                  GEC THRISSUR
+                  GEC IDUKKI
                 </span>
               </div>
 
@@ -105,7 +105,7 @@ export default function TicketsSection() {
                 STUB IDENTIFIER
               </span>
               <span className="text-[#C8B88A] text-[10px] font-bold tracking-widest block">
-                TKT-RAS-0982-GECT
+                TKT-ANV-2026-GECI
               </span>
             </div>
 
@@ -125,20 +125,21 @@ export default function TicketsSection() {
                 ))}
               </div>
               <span className="text-[8px] text-[#8FA396] tracking-[0.3em] block uppercase">
-                SECURE CONCLAVE PASS
+                AUTONOVA-RAS-GECI
               </span>
             </div>
 
             <div className="w-full">
-              <button
-                className="w-full doom-cta font-mono text-[10px] tracking-[0.2em] font-bold py-3 uppercase rounded-none cursor-pointer"
+              <a
+                href="#registration"
+                className="block w-full doom-cta font-mono text-[10px] tracking-[0.2em] font-bold py-3 uppercase rounded-none cursor-pointer text-center"
                 style={{
                   boxShadow:
                     "0 0 0 3px #080D0A, 0 0 0 4px rgba(56, 158, 68, 0.45)",
                 }}
               >
-                COMING SOON
-              </button>
+                CLAIM EVENT PASS
+              </a>
             </div>
           </div>
         </motion.div>

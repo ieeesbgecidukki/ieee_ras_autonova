@@ -13,11 +13,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "PRIM.E CHAPTER II - IEEE RAS SBC GECT",
+  title: "AUTONOVA | IEEE RAS SBC GECI",
   description:
-    "PRIM.E Chapter II: A robotics and automation conclave by IEEE RAS SBC GECT",
+    "AUTONOVA is the flagship robotics, autonomous systems, and embedded intelligence conclave organized by IEEE RAS SBC GECI and IEEE SB GEC Idukki, supported by the IEEE RAS Chapter Initiative Grant.",
   icons: {
-    icon: "/images/prime3d.png",
+    icon: "/images/autonova3d.png",
   },
 };
 

@@ -13,12 +13,12 @@ export default function HeroSection() {
           "radial-gradient(circle at 50% 30%, rgba(46, 125, 50, 0.22), rgba(200, 184, 138, 0.06) 45%, #080D0A 80%)",
       }}
     >
-      <div className="w-full max-w-6xl pt-16 flex justify-between items-start">
-        <span className="text-[#8FA396] text-xs sm:text-sm lg:text-base tracking-[0.25em] uppercase font-motivate">
-          Legacy continues
+      <div className="w-full max-w-6xl pt-16 flex justify-between items-start gap-4">
+        <span className="text-[#8FA396] text-xs sm:text-sm lg:text-base tracking-[0.2em] uppercase font-motivate">
+          Supported by IEEE RAS
         </span>
-        <span className="text-[#8FA396] text-xs sm:text-sm lg:text-base tracking-[0.25em] uppercase font-motivate">
-          Innovation evolves
+        <span className="text-[#C8B88A] text-xs sm:text-sm lg:text-base tracking-[0.2em] uppercase font-motivate text-right">
+          Chapter Initiative Grant
         </span>
       </div>
 
@@ -31,8 +31,8 @@ export default function HeroSection() {
           style={{ width: "clamp(120px, 28vw, 320px)" }}
         >
           <Image
-            src="/images/prime3d.png"
-            alt="PRIM.E 3D Logo"
+            src="/images/autonova3d.png"
+            alt="AUTONOVA 3D Emblem"
             width={320}
             height={320}
             priority
@@ -46,26 +46,26 @@ export default function HeroSection() {
           transition={{ duration: 0.9, delay: 0.2 }}
           className="relative z-0 leading-none font-extralight text-[#EBF2EE] select-none font-robox"
           style={{
-            fontSize: "clamp(80px, 22vw, 260px)",
+            fontSize: "clamp(64px, 18vw, 220px)",
             letterSpacing: "-0.01em",
             textShadow:
               "0 2px 24px rgba(140, 155, 165, 0.28), 0 0 42px rgba(56, 158, 68, 0.14)",
           }}
         >
-          PRIM.E
+          AUTONOVA
         </motion.h1>
 
         <motion.h2
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, delay: 0.45 }}
-          className="text-[#389E44] tracking-[0.45em] uppercase mt-1 font-bold"
+          className="text-[#389E44] tracking-[0.28em] sm:tracking-[0.35em] uppercase mt-1 font-bold"
           style={{
-            fontSize: "clamp(14px, 3.5vw, 36px)",
+            fontSize: "clamp(13px, 2.8vw, 28px)",
             textShadow: "0 0 20px rgba(56, 158, 68, 0.25)",
           }}
         >
-          Chapter II
+          Autonomous Systems Conclave
         </motion.h2>
 
         <motion.p
@@ -82,7 +82,7 @@ export default function HeroSection() {
           >
             RAS
           </span>
-          <span>SBC GECT</span>
+          <span>SBC GECI</span>
         </motion.p>
 
         <motion.div
@@ -95,7 +95,7 @@ export default function HeroSection() {
             className="text-[#389E44] font-bold tracking-[0.3em] uppercase"
             style={{ fontSize: "clamp(14px, 3vw, 28px)" }}
           >
-            July 11 &amp; 12
+            GEC Idukki • 2026
           </span>
         </motion.div>
       </div>
@@ -107,7 +107,7 @@ export default function HeroSection() {
         className="-mt-6 sm:mt-0 text-[#8FA396] text-center tracking-wider"
         style={{ fontSize: "clamp(11px, 2vw, 20px)", letterSpacing: "0.1em" }}
       >
-        Government Engineering College Thrissur
+        Government Engineering College, Idukki
       </motion.p>
     </section>
   );
