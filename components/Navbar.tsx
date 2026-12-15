@@ -24,6 +24,16 @@ const navLinks = [
   { label: "Contact Us", href: "#" },
 ];
 
+const liquidGlassStyle: React.CSSProperties = {
+  background:
+    "linear-gradient(180deg, rgba(235, 242, 238, 0.14) 0%, rgba(17, 28, 21, 0.42) 100%)",
+  backdropFilter: "blur(22px) saturate(160%)",
+  WebkitBackdropFilter: "blur(22px) saturate(160%)",
+  border: "1px solid rgba(235, 242, 238, 0.22)",
+  boxShadow:
+    "inset 0 1px 0.5px rgba(255, 255, 255, 0.35), inset 0 -1px 1px rgba(0, 0, 0, 0.45), 0 12px 32px rgba(0, 0, 0, 0.55)",
+};
+
 const Navbar = memo(function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -41,26 +51,28 @@ const Navbar = memo(function Navbar() {
   };
 
   return (
-    <nav className="fixed top-0 w-full bg-[#080D0A]/82 backdrop-blur-md z-50 border-b border-[#26382D]">
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center h-16 w-full">
-          <div className="hidden md:flex flex-shrink-0 items-center">
-            <span className="text-[#EBF2EE] font-robox font-extralight text-lg lg:text-2xl tracking-widest whitespace-nowrap">
+    <header className="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[94%] max-w-7xl">
+      <nav
+        aria-label="Primary Navigation"
+        style={liquidGlassStyle}
+        className="w-full rounded-full px-5 sm:px-6 lg:px-8"
+      >
+        <div className="flex justify-between items-center h-14 w-full gap-4">
+          <div className="hidden md:flex items-center gap-3 lg:gap-4 xl:gap-7">
+            <span className="text-[#EBF2EE] font-robox font-extralight text-xl lg:text-[28px] leading-none tracking-wider whitespace-nowrap translate-y-[2px] lg:translate-y-[3px]">
               AUTONOVA
             </span>
-          </div>
 
-          <div className="hidden md:flex flex-1 justify-evenly items-center">
-            {desktopLogos.map((logo) => (
-              <img
-                key={logo.id}
-                src={logo.src}
-                alt={logo.alt}
-                className={`${
-                  logo.id === "sb" ? "h-8 lg:h-11" : "h-6 lg:h-9"
-                } w-auto object-contain hover:opacity-75 transition-opacity cursor-pointer`}
-              />
-            ))}
+            <div className="flex items-center gap-3 lg:gap-4 xl:gap-7">
+              {desktopLogos.map((logo) => (
+                <img
+                  key={logo.id}
+                  src={logo.src}
+                  alt={logo.alt}
+                  className="h-6 lg:h-8 w-auto object-contain hover:opacity-75 transition-opacity cursor-pointer"
+                />
+              ))}
+            </div>
           </div>
 
           <div className="flex md:hidden flex-1 items-center justify-between pr-4">
@@ -69,21 +81,19 @@ const Navbar = memo(function Navbar() {
                 key={logo.id}
                 src={logo.src}
                 alt={logo.alt}
-                className={`h-5 w-auto max-w-[20vw] object-contain flex-shrink hover:opacity-75 transition-opacity cursor-pointer${
-                  logo.id === "sb" ? " scale-125" : ""
-                }`}
+                className="h-5 w-auto max-w-[20vw] object-contain flex-shrink hover:opacity-75 transition-opacity cursor-pointer"
               />
             ))}
           </div>
 
           <div className="flex-shrink-0 flex items-center justify-end">
-            <div className="hidden md:flex items-center gap-3.5 lg:gap-6 xl:gap-8">
+            <div className="hidden md:flex items-center gap-3 lg:gap-4 xl:gap-6">
               {navLinks.map((link) => (
                 <a
                   key={link.label}
                   href={link.href}
                   onClick={(e) => handleLinkClick(e, link.label)}
-                  className="text-[#EBF2EE] hover:text-[#389E44] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#389E44] transition-colors duration-200 text-[11px] lg:text-xs font-bold font-motivate tracking-[0.15em] lg:tracking-[0.18em] uppercase cursor-pointer whitespace-nowrap"
+                  className="text-[#EBF2EE] hover:text-[#389E44] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#389E44] transition-colors duration-200 text-[11px] lg:text-xs font-bold font-motivate tracking-[0.14em] lg:tracking-[0.18em] uppercase cursor-pointer whitespace-nowrap"
                 >
                   {link.label}
                 </a>
@@ -100,26 +110,29 @@ const Navbar = memo(function Navbar() {
             </button>
           </div>
         </div>
+      </nav>
 
-        {isOpen && (
-          <div className="md:hidden pb-4 space-y-2 border-t border-[#26382D]/60 pt-2">
-            {navLinks.map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                className="block text-[#EBF2EE] hover:text-[#389E44] focus-visible:outline-2 focus-visible:outline-[#389E44] transition-colors duration-200 py-2 text-xs font-bold font-motivate tracking-widest uppercase cursor-pointer"
-                onClick={(e) => {
-                  handleLinkClick(e, link.label);
-                  closeMenu();
-                }}
-              >
-                {link.label}
-              </a>
-            ))}
-          </div>
-        )}
-      </div>
-    </nav>
+      {isOpen && (
+        <div
+          style={liquidGlassStyle}
+          className="md:hidden mt-3 rounded-3xl px-5 py-3 space-y-1.5"
+        >
+          {navLinks.map((link) => (
+            <a
+              key={link.label}
+              href={link.href}
+              className="block text-[#EBF2EE] hover:text-[#389E44] focus-visible:outline-2 focus-visible:outline-[#389E44] transition-colors duration-200 py-2 text-xs font-bold font-motivate tracking-widest uppercase cursor-pointer"
+              onClick={(e) => {
+                handleLinkClick(e, link.label);
+                closeMenu();
+              }}
+            >
+              {link.label}
+            </a>
+          ))}
+        </div>
+      )}
+    </header>
   );
 });
 
