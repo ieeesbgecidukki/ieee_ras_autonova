@@ -13,10 +13,10 @@ export default function AboutSection() {
 
         <div className="flex flex-col lg:flex-row items-start gap-8 mb-20">
           <div className="flex-1 space-y-4">
-            <h3 className="text-4xl font-bold font-motivate tracking-wider text-[#EBF2EE] uppercase">
+            <h3 className="text-4xl font-bold font-robox tracking-wider text-[#EBF2EE] uppercase">
               AUTONOVA CONCLAVE
             </h3>
-            <p className="text-[#8FA396] font-extralight text-2xl leading-relaxed font-motivate">
+            <p className="text-[#8FA396] font-extralight text-base sm:text-lg leading-relaxed font-motivate">
               Hosted in the high ranges of Idukki at Government Engineering
               College, Idukki, AUTONOVA is the flagship hands-on robotics,
               automation, and intelligent hardware conclave by IEEE RAS SBC
@@ -54,7 +54,7 @@ export default function AboutSection() {
             <h3 className="text-2xl font-bold font-motivate tracking-wider text-[#EBF2EE] uppercase">
               IEEE SB GEC IDUKKI
             </h3>
-            <p className="text-[#8FA396] leading-relaxed text-2xl font-extralight font-motivate">
+            <p className="text-[#8FA396] leading-relaxed text-base sm:text-lg font-extralight font-motivate">
               Presented by IEEE RAS SBC GECI in collaboration with IEEE Student
               Branch GEC Idukki—active since December 2019 and recognized among
               Kerala&apos;s most dynamic student branches. Rooted in peer-led
