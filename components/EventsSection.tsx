@@ -87,71 +87,6 @@ const eventCategories: EventCategory[] = [
       },
     ],
   },
-  {
-    title: "DISTINGUISHED LECTURE PROGRAM",
-    items: [
-      {
-        title: "Space Robotics & Autonomy Keynote",
-        sub: "Session 01",
-        time: "1 Hour",
-        image: "/images/DLP.jpg",
-        description:
-          "An IEEE RAS Distinguished Lecturer Program (DLP) keynote hosted by IEEE RAS SBC GECI as part of AUTONOVA.\n\n🎙️ Topic: Recent Advances in Space Robotics and Autonomous Systems\n👩‍🏫 Distinguished Speaker: Prof. Yang Gao (King's College London)\n🏛️ Venue: Government Engineering College, Idukki\n\nExplore planetary rovers, resilient autonomy in extreme terrain, and global robotics research directions. Complimentary entry for GECI IEEE members and AUTONOVA pass holders (₹100 Open Entry).",
-        syllabus: [],
-        link: "https://ieee-ras-sbc-geci.vercel.app/",
-      },
-    ],
-  },
-  {
-    title: "COMPETITIONS",
-    items: [
-      {
-        title: "Autonomous Line Follower",
-        sub: "Race 01",
-        time: "INR 25,000 Pool",
-        image: "/images/LineFollower.jpg",
-        description:
-          "High-speed PID control meets razor-sharp optical sensing inside the AUTONOVA Autonomous Arena at GEC Idukki.\n\nBuild an autonomous bot capable of navigating tight hairpins, intersections, and rapid elevation shifts under timed qualification runs.\n\n• Prize Pool: ₹25,000\n• Team Size: Up to 5 Builders (30 Teams Max)\n• Registration Fee: ₹1,000 per Team\n• Arena Venue: Government Engineering College, Idukki",
-        syllabus: [],
-        link: "https://ieee-ras-sbc-geci.vercel.app/",
-      },
-      {
-        title: "Autonomous Maze Solver",
-        sub: "Race 02",
-        time: "INR 25,000 Pool",
-        image: "/images/MazeSolver.jpg",
-        description:
-          "No remote control. Pure onboard pathfinding, mapping memory, and algorithmic precision.\n\nDeploy flood-fill or wall-mapping autonomy to chart an unknown labyrinth on the first pass and sprint the shortest path in run two.\n\n• Prize Pool: ₹25,000\n• Team Size: Up to 5 Builders (30 Teams Max)\n• Registration Fee: ₹1,000 per Team\n• Arena Venue: Government Engineering College, Idukki",
-        syllabus: [],
-        link: "https://ieee-ras-sbc-geci.vercel.app/",
-      },
-      {
-        title: "Microcontroller Hardware Sprint",
-        sub: "Race 03",
-        time: "INR 11,100 Pool",
-        image: "/images/Microthon.jpg",
-        description:
-          "Five hours of intense embedded architecture, circuit debugging, and live hardware demonstration at AUTONOVA.\n\nCompete across dedicated STM32, Raspberry Pi, or ESP32 tracks to solve real-world automation challenges under clock pressure.\n\n• Hardware Prize Pool: ₹11,100 across 3 tracks\n• Track Capacity: 10 Teams per Platform (Up to 3 members/team)\n• Entry Fee: ₹1,200 per Team | 5-Hour Live Build\n• Venue: Government Engineering College, Idukki",
-        syllabus: [],
-        link: "https://ieee-ras-sbc-geci.vercel.app/",
-      },
-    ],
-  },
-  {
-    title: "PRE EVENTS",
-    items: [
-      {
-        title: "Alumni Robotics Roundtable",
-        sub: "Pre-Event 01",
-        time: "1 Hour",
-        image: "/images/pre1.jpg",
-        description:
-          "Kick off the road to AUTONOVA with an interactive online mentoring session hosted by IEEE RAS SBC GECI & IEEE SB GEC Idukki.\n\nHear directly from GECI engineering alumni transitioning from student branch leadership into industry robotics, embedded software, and technology consulting.\n\n• Mode: Online Live Interactive Session\n• Entry: Complimentary for GECI Students | ₹20 External Attendees",
-        syllabus: [],
-        link: "https://ieee-ras-sbc-geci.vercel.app/",
-      },
-    ],
-  },
 ];
 
 const EventsSection = memo(function EventsSection() {
@@ -220,7 +155,6 @@ const EventsSection = memo(function EventsSection() {
               }`}
             >
               {category.items.map((item) => {
-                const isPrizePool = item.time.includes("Pool");
                 return (
                   <motion.div
                     key={item.title}
@@ -261,13 +195,7 @@ const EventsSection = memo(function EventsSection() {
                         </div>
                       )}
                       <div className="absolute inset-0 bg-gradient-to-t from-[#111C15] via-[#080D0A]/35 to-transparent" />
-                      <span
-                        className={`absolute top-4 left-4 text-[9px] tracking-[0.25em] uppercase z-10 px-2 py-0.5 border ${
-                          isPrizePool
-                            ? "bg-[#EC1D24] text-[#EBF2EE] border-[#EC1D24] font-bold"
-                            : "bg-[#080D0A]/80 text-[#8C9BA5] border-[#8C9BA5]/35"
-                        }`}
-                      >
+                      <span className="absolute top-4 left-4 text-[9px] tracking-[0.25em] uppercase z-10 px-2 py-0.5 border bg-[#080D0A]/80 text-[#8C9BA5] border-[#8C9BA5]/35">
                         {item.sub}
                       </span>
                     </div>
@@ -278,11 +206,7 @@ const EventsSection = memo(function EventsSection() {
                       </h4>
                       <div className="flex items-center justify-between text-xs tracking-widest uppercase">
                         <span
-                          className={
-                            isPrizePool
-                              ? "px-2 py-0.5 bg-[#EC1D24]/12 border border-[#EC1D24]/45 text-[#EC1D24] font-bold"
-                              : "text-[#8FA396]"
-                          }
+                          className="text-[#8FA396]"
                         >
                           {item.time}
                         </span>
@@ -331,13 +255,7 @@ const EventsSection = memo(function EventsSection() {
 
               <div className="flex items-center justify-between text-[9px] text-[#8C9BA5] tracking-[0.25em] uppercase border-b border-[#26382D] pb-4 mb-6 mt-4">
                 <span>{selectedEvent.sub}</span>
-                <span
-                  className={`flex items-center gap-1 ${
-                    selectedEvent.time.includes("Pool")
-                      ? "px-2 py-0.5 bg-[#EC1D24]/12 border border-[#EC1D24]/45 text-[#EC1D24] font-bold"
-                      : "text-[#EBF2EE]"
-                  }`}
-                >
+                <span className="flex items-center gap-1 text-[#EBF2EE]">
                   <Clock className="w-3 h-3 text-[#8C9BA5]" />
                   {selectedEvent.time}
                 </span>
