@@ -41,11 +41,11 @@ const Navbar = memo(function Navbar() {
   };
 
   return (
-    <nav className="fixed top-0 w-full bg-black/95 backdrop-blur-sm z-50 border-b border-zinc-900">
+    <nav className="fixed top-0 w-full bg-[#080D0A]/82 backdrop-blur-md z-50 border-b border-[#26382D]">
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16 w-full">
           <div className="hidden md:flex flex-shrink-0 items-center">
-            <span className="text-white font-robox font-extralight text-2xl tracking-widest">
+            <span className="text-[#EBF2EE] font-robox font-extralight text-2xl tracking-widest">
               PRIM.E
             </span>
           </div>
@@ -83,7 +83,7 @@ const Navbar = memo(function Navbar() {
                   key={link.label}
                   href={link.href}
                   onClick={(e) => handleLinkClick(e, link.label)}
-                  className="text-white hover:text-neutral-300 transition text-xs font-bold font-motivate tracking-[0.18em] uppercase cursor-pointer"
+                  className="text-[#EBF2EE] hover:text-[#389E44] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#389E44] transition-colors duration-200 text-xs font-bold font-motivate tracking-[0.18em] uppercase cursor-pointer"
                 >
                   {link.label}
                 </a>
@@ -92,7 +92,7 @@ const Navbar = memo(function Navbar() {
 
             <button
               onClick={toggleMenu}
-              className="md:hidden text-white hover:text-neutral-300 transition p-1 cursor-pointer"
+              className="md:hidden text-[#EBF2EE] hover:text-[#389E44] focus-visible:outline-2 focus-visible:outline-[#389E44] transition-colors duration-200 p-1 cursor-pointer"
               aria-label="Toggle navigation menu"
               aria-expanded={isOpen}
             >
@@ -102,12 +102,12 @@ const Navbar = memo(function Navbar() {
         </div>
 
         {isOpen && (
-          <div className="md:hidden pb-4 space-y-2">
+          <div className="md:hidden pb-4 space-y-2 border-t border-[#26382D]/60 pt-2">
             {navLinks.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
-                className="block text-white hover:text-neutral-300 transition py-2 text-xs font-bold font-motivate tracking-widest uppercase cursor-pointer"
+                className="block text-[#EBF2EE] hover:text-[#389E44] focus-visible:outline-2 focus-visible:outline-[#389E44] transition-colors duration-200 py-2 text-xs font-bold font-motivate tracking-widest uppercase cursor-pointer"
                 onClick={(e) => {
                   handleLinkClick(e, link.label);
                   closeMenu();

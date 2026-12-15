@@ -4,19 +4,19 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="bg-black py-24 sm:py-32 px-6 sm:px-10 lg:px-16 border-t border-gray-800"
+      className="bg-[#080D0A] py-24 sm:py-32 px-6 sm:px-10 lg:px-16 border-t border-[#26382D]"
     >
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-5xl sm:text-6xl font-robox font-extralight tracking-widest text-white uppercase text-center mb-16">
+        <h2 className="text-5xl sm:text-6xl font-robox font-extralight tracking-widest text-[#EBF2EE] uppercase text-center mb-16">
           ABOUT US
         </h2>
 
         <div className="flex flex-col lg:flex-row items-start gap-8 mb-20">
           <div className="flex-1 space-y-4">
-            <h3 className="text-4xl font-bold font-motivate tracking-wider text-white uppercase">
+            <h3 className="text-4xl font-bold font-motivate tracking-wider text-[#EBF2EE] uppercase">
               PRIM.E CHAPTER II
             </h3>
-            <p className="text-gray-300 font-extralight text-2xl leading-relaxed font-motivate">
+            <p className="text-[#8FA396] font-extralight text-2xl leading-relaxed font-motivate">
               PRIM.E is an event organized by IEEE RAS SBC GECT as part of
               receiving the Chapter Initiative Grant by IEEE RAS. It is an
               all-Kerala robotics and automation conclave that brings together
@@ -30,13 +30,13 @@ export default function AboutSection() {
               it a dynamic platform for learning, networking, and showcasing
               talent.
             </p>
-            <button className="mt-4 border border-white text-white px-6 py-2 font-bold font-motivate tracking-widest uppercase hover:bg-white hover:text-black transition cursor-pointer text-sm">
+            <button className="doom-cta mt-4 px-6 py-2.5 font-bold font-motivate tracking-widest uppercase cursor-pointer text-sm rounded-none">
               Download PRIM.E Brochure
             </button>
           </div>
 
           <div className="w-full lg:w-auto flex-shrink-0 flex justify-center lg:justify-end items-start lg:pt-2">
-            <div className="w-full max-w-[150px] sm:max-w-[180px] lg:max-w-[240px] border border-gray-700 bg-gray-900/50 rounded-xl p-4 flex items-center justify-center">
+            <div className="w-full max-w-[150px] sm:max-w-[180px] lg:max-w-[240px] doom-armor-card rounded-xl p-4 flex items-center justify-center">
               <Image
                 src="/images/prime3d.png"
                 alt="PRIM.E Robot"
@@ -51,10 +51,10 @@ export default function AboutSection() {
 
         <div className="flex flex-col lg:flex-row items-start gap-8">
           <div className="flex-1 space-y-4">
-            <h3 className="text-2xl font-bold font-motivate tracking-wider text-white uppercase">
+            <h3 className="text-2xl font-bold font-motivate tracking-wider text-[#EBF2EE] uppercase">
               IEEE SB GECT
             </h3>
-            <p className="text-gray-300 leading-relaxed text-2xl font-extralight font-motivate">
+            <p className="text-[#8FA396] leading-relaxed text-2xl font-extralight font-motivate">
               Being the very first technical society student branch of the
               institution, the SB has played a very vital and crucial role in the
               development of research and technology in the institution. The SB
@@ -68,7 +68,7 @@ export default function AboutSection() {
           </div>
 
           <div className="w-full lg:w-auto flex-shrink-0 flex justify-center lg:justify-end items-start lg:pt-2">
-            <div className="w-full max-w-[150px] sm:max-w-[180px] lg:max-w-[240px] border border-gray-700 bg-gray-900/50 rounded-xl p-4 flex items-center justify-center">
+            <div className="w-full max-w-[150px] sm:max-w-[180px] lg:max-w-[240px] doom-armor-card rounded-xl p-4 flex items-center justify-center">
               <Image
                 src="/images/SB_LOGO.png"
                 alt="IEEE SB GECT Logo"

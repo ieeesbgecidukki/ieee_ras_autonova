@@ -109,13 +109,13 @@ const GallerySection = memo(function GallerySection() {
   return (
     <section
       id="gallery"
-      className="bg-black py-24 sm:py-32 px-6 sm:px-10 lg:px-16 min-h-screen border-t border-zinc-900 overflow-hidden flex flex-col justify-center"
+      className="bg-[#080D0A] py-24 sm:py-32 px-6 sm:px-10 lg:px-16 min-h-screen border-t border-[#26382D] overflow-hidden flex flex-col justify-center"
     >
       <div className="max-w-6xl mx-auto w-full text-center">
         <div className="mb-16">
           <h2
             ref={titleRef}
-            className="text-white text-4xl sm:text-6xl md:text-8xl font-extralight tracking-tight font-robox uppercase"
+            className="text-[#EBF2EE] text-4xl sm:text-6xl md:text-8xl font-extralight tracking-tight font-robox uppercase"
           >
             PRIM.E GALLERY
           </h2>
@@ -136,7 +136,7 @@ const GallerySection = memo(function GallerySection() {
             initial={{ opacity: 0, y: 10 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="text-white text-2xl sm:text-4xl font-robox tracking-widest uppercase mb-12"
+            className="text-[#EBF2EE] text-2xl sm:text-4xl font-robox tracking-widest uppercase mb-12"
           >
             LOGOS
           </motion.h3>
@@ -199,8 +199,8 @@ const GallerySection = memo(function GallerySection() {
                 style={{ willChange: "transform, opacity, filter" }}
                 className={`absolute left-1/2 top-1/2 w-[240px] sm:w-[540px] h-[150px] sm:h-[320px] rounded-none overflow-hidden select-none ${
                   isCenter
-                    ? "border-2 border-white shadow-[0_20px_50px_rgba(255,255,255,0.08)] cursor-pointer"
-                    : "border border-white/10 pointer-events-none"
+                    ? "border-2 border-[#389E44] shadow-[0_20px_50px_rgba(56,158,68,0.22)] cursor-pointer"
+                    : "border border-[#26382D] pointer-events-none"
                 }`}
               >
                 <Image
@@ -213,12 +213,12 @@ const GallerySection = memo(function GallerySection() {
                 />
                 {isCenter && (
                   <>
-                    <div className="absolute top-2 left-2 w-4 h-4 border-t-2 border-l-2 border-white/80 z-20 pointer-events-none" />
-                    <div className="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-white/80 z-20 pointer-events-none" />
-                    <div className="absolute bottom-2 left-2 w-4 h-4 border-b-2 border-l-2 border-white/80 z-20 pointer-events-none" />
-                    <div className="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-white/80 z-20 pointer-events-none" />
-                    <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(255,255,255,0)_95%,rgba(255,255,255,0.06)_98%,rgba(255,255,255,0)_100%)] bg-[length:100%_20px] pointer-events-none animate-scanline" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
+                    <div className="absolute top-2 left-2 w-4 h-4 border-t-2 border-l-2 border-[#C8B88A]/85 z-20 pointer-events-none" />
+                    <div className="absolute top-2 right-2 w-4 h-4 border-t-2 border-r-2 border-[#C8B88A]/85 z-20 pointer-events-none" />
+                    <div className="absolute bottom-2 left-2 w-4 h-4 border-b-2 border-l-2 border-[#C8B88A]/85 z-20 pointer-events-none" />
+                    <div className="absolute bottom-2 right-2 w-4 h-4 border-b-2 border-r-2 border-[#C8B88A]/85 z-20 pointer-events-none" />
+                    <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(56,158,68,0)_95%,rgba(56,158,68,0.1)_98%,rgba(56,158,68,0)_100%)] bg-[length:100%_20px] pointer-events-none animate-scanline" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#080D0A]/75 via-transparent to-transparent pointer-events-none" />
                   </>
                 )}
               </motion.div>

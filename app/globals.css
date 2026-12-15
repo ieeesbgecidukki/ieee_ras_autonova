@@ -14,6 +14,20 @@
   font-style: normal;
 }
 
+:root {
+  --bg-primary: #080D0A;
+  --bg-secondary: #111C15;
+  --bg-elevated: #1B2B21;
+  --accent-emerald: #389E44;
+  --accent-emerald-hover: #2E7D32;
+  --accent-emerald-glow: rgba(56, 158, 68, 0.25);
+  --accent-steel: #8C9BA5;
+  --accent-brass: #C8B88A;
+  --text-primary: #EBF2EE;
+  --text-secondary: #8FA396;
+  --border-armor: #26382D;
+}
+
 @theme inline {
   --font-robox: "HeatRobox", sans-serif;
   --font-motivate: "Motivate", sans-serif;
@@ -23,11 +37,43 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: #000000;
-  color: #ffffff;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
 }
 
 body {
-  background-color: #000000;
-  color: #ffffff;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.doom-cta {
+  background-color: var(--accent-emerald);
+  color: var(--bg-primary);
+  transition: background-color 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.doom-cta:hover {
+  background-color: var(--accent-emerald-hover);
+  box-shadow: 0 0 22px var(--accent-emerald-glow);
+}
+
+.doom-cta:active {
+  transform: scale(0.985);
+}
+
+.doom-cta:focus-visible {
+  outline: 2px solid var(--accent-emerald);
+  outline-offset: 2px;
+}
+
+.doom-armor-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-armor);
+  background-image: linear-gradient(90deg, rgba(140, 155, 165, 0.3), rgba(140, 155, 165, 0.08)),
+    linear-gradient(180deg, rgba(140, 155, 165, 0.3), rgba(140, 155, 165, 0.08));
+  background-size: 100% 1px, 1px 100%;
+  background-position: 0 0, 0 0;
+  background-repeat: no-repeat;
 }

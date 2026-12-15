@@ -20,7 +20,7 @@ function HighlightText({ text }: { text: string }) {
           return (
             <span
               key={i}
-              className="inline-block border text-black bg-white px-1 mx-0.5 leading-tight"
+              className="inline-block border border-[#389E44]/70 text-[#080D0A] bg-[#389E44] px-1.5 mx-0.5 leading-tight font-bold shadow-[0_0_12px_rgba(56,158,68,0.25)]"
               style={{ verticalAlign: "middle" }}
             >
               {match[1]}
@@ -74,7 +74,7 @@ function TimelineItem({
           className="w-[calc(50%-1px)] flex justify-end pr-6 sm:pr-10"
         >
           <span
-            className="text-white text-right font-motivate"
+            className="text-[#EBF2EE] text-right font-motivate"
             style={{
               fontSize: "clamp(14px, 3.5vw, 25px)",
               lineHeight: 1.35,
@@ -96,7 +96,7 @@ function TimelineItem({
             initial={{ scale: 0 }}
             animate={isInView ? { scale: 1 } : { scale: 0 }}
             transition={{ duration: 0.3, delay: 0.05 * index }}
-            className="absolute w-2 h-2 rounded-full bg-white"
+            className="absolute w-2 h-2 rounded-full bg-[#389E44] shadow-[0_0_10px_rgba(56,158,68,0.6)]"
             style={{ left: -3 }}
           />
         ) : (
@@ -109,14 +109,14 @@ function TimelineItem({
             className="absolute flex items-center"
             style={{ left: 0, transformOrigin: "left" }}
           >
-            <div className="bg-white" style={{ width: 28, height: 1 }} />
+            <div className="bg-[#8C9BA5]" style={{ width: 28, height: 1 }} />
             <div
               style={{
                 width: 0,
                 height: 0,
                 borderTop: "4px solid transparent",
                 borderBottom: "4px solid transparent",
-                borderLeft: "6px solid white",
+                borderLeft: "6px solid #389E44",
               }}
             />
           </motion.div>
@@ -133,7 +133,7 @@ function TimelineItem({
           className="w-[calc(50%-1px)] flex justify-start pl-10 sm:pl-14"
         >
           <span
-            className="text-white text-left font-motivate"
+            className="text-[#EBF2EE] text-left font-motivate"
             style={{
               fontSize: "clamp(14px, 3.5vw, 25px)",
               lineHeight: 1.35,
@@ -156,7 +156,7 @@ export default function HighlightsSection() {
   return (
     <section
       id="highlights"
-      className={`relative bg-black min-h-screen py-24 sm:py-32 px-6 sm:px-10 lg:px-16 overflow-hidden ${ibmPlexMono.className}`}
+      className={`relative bg-[#080D0A] border-t border-[#26382D] min-h-screen py-24 sm:py-32 px-6 sm:px-10 lg:px-16 overflow-hidden ${ibmPlexMono.className}`}
     >
       <div className="relative max-w-6xl mx-auto">
         <motion.h2
@@ -164,7 +164,7 @@ export default function HighlightsSection() {
           initial={{ opacity: 0, y: -30 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: -30 }}
           transition={{ duration: 0.7, ease: "easeOut" }}
-          className="text-white mb-6 leading-none font-robox font-extralight text-center "
+          className="text-[#EBF2EE] mb-6 leading-none font-robox font-extralight text-center "
           style={{
             fontSize: "clamp(20px, 11vw, 90px)",
             letterSpacing: "-0.01em",
@@ -182,7 +182,7 @@ export default function HighlightsSection() {
           {badges.map((badge) => (
             <span
               key={badge}
-              className="border border-white text-white px-4 py-1.5 font-motivate"
+              className="doom-armor-card text-[#C8B88A] px-4 py-1.5 font-motivate"
               style={{
                 fontSize: "clamp(14px, 3vw, 25px)",
                 letterSpacing: "0.05em",
@@ -203,13 +203,12 @@ export default function HighlightsSection() {
               alt=""
               width={480}
               height={480}
-              className="w-1/2 max-w-sm h-auto object-contain "
-              style={{ opacity: 100 }}
+              className="w-1/2 max-w-sm h-auto object-contain opacity-20"
             />
           </div>
 
           <div
-            className="absolute top-0 bottom-0 bg-zinc-800 overflow-hidden"
+            className="absolute top-0 bottom-0 bg-[#26382D] overflow-hidden"
             style={{
               left: "50%",
               width: 1,
@@ -219,12 +218,12 @@ export default function HighlightsSection() {
             <motion.div
               animate={{ y: ["-100%", "300%"] }}
               transition={{ repeat: Infinity, duration: 6, ease: "linear" }}
-              className="w-full h-32 bg-gradient-to-b from-transparent via-white to-transparent"
+              className="w-full h-32 bg-gradient-to-b from-transparent via-[#389E44] to-transparent"
             />
           </div>
 
           <div
-            className="absolute bg-white rounded-full"
+            className="absolute bg-[#389E44] rounded-full"
             style={{
               left: "50%",
               top: 0,
@@ -234,7 +233,7 @@ export default function HighlightsSection() {
             }}
           />
           <div
-            className="absolute bg-white rounded-full"
+            className="absolute bg-[#389E44] rounded-full"
             style={{
               left: "50%",
               bottom: 0,

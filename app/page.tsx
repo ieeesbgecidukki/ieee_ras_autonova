@@ -10,7 +10,7 @@ import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <main className="bg-black text-white overflow-hidden">
+    <main className="bg-[#080D0A] text-[#EBF2EE] overflow-hidden">
       <Navbar />
       <HeroSection />
       <HighlightsSection />

@@ -28,7 +28,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body className="antialiased bg-black text-white">{children}</body>
+      <body className="antialiased bg-[#080D0A] text-[#EBF2EE] selection:bg-[#389E44]/30 selection:text-[#EBF2EE]">
+        {children}
+      </body>
     </html>
   );
 }
