@@ -46,7 +46,7 @@ export default function HeroSection() {
           transition={{ duration: 0.9, delay: 0.2 }}
           className="relative z-0 leading-none font-extralight text-[#EBF2EE] select-none font-robox"
           style={{
-            fontSize: "clamp(64px, 18vw, 220px)",
+            fontSize: "clamp(52px, 15vw, 180px)",
             letterSpacing: "-0.01em",
             textShadow:
               "0 2px 24px rgba(140, 155, 165, 0.28), 0 0 42px rgba(56, 158, 68, 0.14)",
@@ -84,31 +84,7 @@ export default function HeroSection() {
           </span>
           <span>SBC GECI</span>
         </motion.p>
-
-        <motion.div
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.75 }}
-          className="mt-8 sm:mt-10 border border-[#389E44]/80 bg-[#111C15]/75 px-10 sm:px-14 py-3 sm:py-4 shadow-[0_0_24px_rgba(56,158,68,0.25)]"
-        >
-          <span
-            className="text-[#389E44] font-bold tracking-[0.3em] uppercase"
-            style={{ fontSize: "clamp(14px, 3vw, 28px)" }}
-          >
-            GEC Idukki • 2026
-          </span>
-        </motion.div>
       </div>
-
-      <motion.p
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.8, delay: 0.9 }}
-        className="-mt-6 sm:mt-0 text-[#8FA396] text-center tracking-wider"
-        style={{ fontSize: "clamp(11px, 2vw, 20px)", letterSpacing: "0.1em" }}
-      >
-        Government Engineering College, Idukki
-      </motion.p>
     </section>
   );
 }
