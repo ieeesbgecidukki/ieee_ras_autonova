@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Globe, Mail, X } from "lucide-react";
+import { Globe, Mail, MapPin, X } from "lucide-react";
 
 const contacts = [
   {
@@ -262,6 +262,15 @@ export default function Footer() {
                     </div>
                   </a>
                 ))}
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=9.850909%2C76.940021"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-6 flex w-full items-center justify-center gap-2 doom-cta px-4 py-3 text-xs font-bold tracking-[0.2em] uppercase"
+                >
+                  <MapPin className="h-4 w-4" aria-hidden="true" />
+                  Get Directions
+                </a>
               </div>
             </motion.div>
           </div>

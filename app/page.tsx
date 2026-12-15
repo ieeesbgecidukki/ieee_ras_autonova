@@ -5,7 +5,6 @@ import TicketsSection from "@/components/TicketsSection";
 import AboutSection from "@/components/AboutSection";
 import EventsSection from "@/components/EventsSection";
 import RegistrationSection from "@/components/RegistrationSection";
-import GallerySection from "@/components/GallerySection";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -18,7 +17,6 @@ export default function Home() {
       <AboutSection />
       <EventsSection />
       <RegistrationSection />
-      <GallerySection />
       <Footer />
     </main>
   );
