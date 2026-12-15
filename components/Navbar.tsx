@@ -56,7 +56,9 @@ const Navbar = memo(function Navbar() {
                 key={logo.id}
                 src={logo.src}
                 alt={logo.alt}
-                className="h-9 w-auto object-contain hover:opacity-75 transition-opacity cursor-pointer"
+                className={`h-9 w-auto object-contain hover:opacity-75 transition-opacity cursor-pointer${
+                  logo.id === "sb" ? " scale-125" : ""
+                }`}
               />
             ))}
           </div>
@@ -67,7 +69,9 @@ const Navbar = memo(function Navbar() {
                 key={logo.id}
                 src={logo.src}
                 alt={logo.alt}
-                className="h-5 w-auto max-w-[20vw] object-contain flex-shrink hover:opacity-75 transition-opacity cursor-pointer"
+                className={`h-5 w-auto max-w-[20vw] object-contain flex-shrink hover:opacity-75 transition-opacity cursor-pointer${
+                  logo.id === "sb" ? " scale-125" : ""
+                }`}
               />
             ))}
           </div>
