@@ -152,40 +152,32 @@ export default function Footer() {
               <ul className="space-y-2">
                 <li>
                   <a
+                    href="https://whatsapp.com/channel/0029VakFNEKHwXbK4QLChC1C"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
+                  >
+                    WhatsApp
+                  </a>
+                </li>
+                <li>
+                  <a
                     href="https://www.instagram.com/ieee_ras_geci"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
                   >
-                    IEEE RAS SBC GECI
+                    Instagram
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://www.instagram.com/ieee_geci/"
+                    href="https://www.linkedin.com/company/ieeesbgeci/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
                   >
-                    IEEE SB GECI
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="https://www.instagram.com/ieeeraskc"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
-                  >
-                    IEEE RAS Kerala Chapter
-                  </a>
-                </li>
-                <li>
-                  <a
-                    href="mailto:ieeesb@gecidukki.ac.in"
-                    className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm tracking-wider"
-                  >
-                    ieeesb@gecidukki.ac.in
+                    LinkedIn
                   </a>
                 </li>
               </ul>
