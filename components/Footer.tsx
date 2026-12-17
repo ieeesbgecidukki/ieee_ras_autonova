@@ -119,33 +119,28 @@ export default function Footer() {
               <ul className="space-y-2">
                 <li>
                   <a
-                    href="https://ieee-ras-sbc-geci.vercel.app/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
-                  >
-                    IEEE RAS SBC GECI
-                  </a>
-                </li>
-                <li>
-                  <a
                     href="https://www.ieeesbgecidukki.org/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
                   >
-                    IEEE SB GEC Idukki
+                    IEEE SB GECI
                   </a>
                 </li>
                 <li>
                   <a
-                    href="https://ras.ieeekerala.org/"
+                    href="https://www.instagram.com/ieeeraskc"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
                   >
                     IEEE RAS Kerala Chapter
                   </a>
+                </li>
+                <li>
+                  <span className="text-[#8FA396] text-sm uppercase tracking-wider">
+                    GEC Idukki
+                  </span>
                 </li>
               </ul>
             </div>
@@ -157,7 +152,7 @@ export default function Footer() {
               <ul className="space-y-2">
                 <li>
                   <a
-                    href="https://ieee-ras-sbc-geci.vercel.app/"
+                    href="https://www.instagram.com/ieee_ras_geci"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
@@ -167,12 +162,22 @@ export default function Footer() {
                 </li>
                 <li>
                   <a
-                    href="https://www.ieeesbgecidukki.org/"
+                    href="https://www.instagram.com/ieee_geci/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
                   >
-                    IEEE SB GECI Web
+                    IEEE SB GECI
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.instagram.com/ieeeraskc"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
+                  >
+                    IEEE RAS Kerala Chapter
                   </a>
                 </li>
                 <li>
