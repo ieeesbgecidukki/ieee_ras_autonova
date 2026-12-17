@@ -197,3 +197,17 @@ body {
     display: none;
   }
 }
+
+@keyframes loader-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-loader-shimmer {
+  animation: loader-shimmer 1.4s ease-in-out infinite;
+}

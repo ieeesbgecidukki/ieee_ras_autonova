@@ -1,4 +1,5 @@
 import Navbar from "@/components/Navbar";
+import LoadingScreen from "@/components/LoadingScreen";
 import HeroSection from "@/components/HeroSection";
 import HighlightsSection from "@/components/HighlightsSection";
 import TicketsSection from "@/components/TicketsSection";
@@ -10,6 +11,7 @@ import Footer from "@/components/Footer";
 export default function Home() {
   return (
     <main className="bg-[#080D0A] text-[#EBF2EE] overflow-hidden">
+      <LoadingScreen />
       <Navbar />
       <HeroSection />
       <HighlightsSection />
