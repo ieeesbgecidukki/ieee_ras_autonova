@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description:
     "AUTONOVA is the flagship robotics, autonomous systems, and embedded intelligence conclave organized by IEEE RAS SBC GECI and IEEE SB GEC Idukki, supported by the IEEE RAS Chapter Initiative Grant.",
   icons: {
-    icon: "/images/autonova3d.png",
+    icon: "/images/autonova-icon.svg",
   },
 };
 

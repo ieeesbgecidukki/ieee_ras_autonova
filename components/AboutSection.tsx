@@ -36,15 +36,25 @@ export default function AboutSection() {
           </div>
 
           <div className="w-full lg:w-auto flex-shrink-0 flex justify-center lg:justify-end items-start lg:pt-2">
-            <div className="w-full max-w-[150px] sm:max-w-[180px] lg:max-w-[240px] doom-armor-card rounded-xl p-4 flex items-center justify-center">
-              <Image
-                src="/images/autonova3d.png"
-                alt="AUTONOVA Emblem"
-                width={240}
-                height={240}
-                className="w-full h-auto object-contain"
-                priority
-              />
+            <div className="w-full max-w-[240px] sm:max-w-[260px] doom-armor-card rounded-xl px-6 py-7 overflow-hidden flex flex-col items-center justify-center text-center gap-3">
+              <span className="inline-flex items-center gap-2 font-motivate text-[10px] tracking-[0.25em] uppercase text-[#8FA396]">
+                <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#EC1D24]" />
+                EDITION // 2026
+              </span>
+              <span
+                className="font-robox font-extralight text-xl sm:text-2xl text-[#EBF2EE] tracking-wide leading-none whitespace-nowrap"
+                style={{
+                  textShadow:
+                    "0 2px 16px rgba(140, 155, 165, 0.25), 0 0 24px rgba(56, 158, 68, 0.16)",
+                }}
+              >
+                AUTONOVA
+              </span>
+              <div className="w-full h-px bg-[#26382D]" />
+              <div className="flex flex-col gap-1 font-motivate text-[11px] tracking-[0.18em] uppercase text-[#389E44]">
+                <span>Flagship Conclave</span>
+                <span className="text-[#8FA396]">IEEE RAS • GEC Idukki</span>
+              </div>
             </div>
           </div>
         </div>

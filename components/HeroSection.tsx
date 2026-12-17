@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 
@@ -25,20 +24,14 @@ export default function HeroSection() {
 
       <div className="flex flex-col items-center justify-center flex-1 w-full max-w-5xl text-center py-2 sm:py-4">
         <motion.div
-          initial={{ opacity: 0, y: -16 }}
+          initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.85, ease: [0.16, 1, 0.3, 1] }}
-          className="-mb-2 sm:-mb-3"
-          style={{ width: "clamp(140px, 19vw, 250px)" }}
+          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+          className="mb-3 sm:mb-4 inline-flex items-center gap-2.5 font-motivate text-[11px] sm:text-xs uppercase tracking-[0.3em] text-[#8C9BA5]"
         >
-          <Image
-            src="/images/autonova3d.png"
-            alt="AUTONOVA 3D Emblem"
-            width={250}
-            height={250}
-            priority
-            className="w-full h-auto object-contain drop-shadow-[0_12px_28px_rgba(0,0,0,0.65)]"
-          />
+          <span aria-hidden="true" className="h-px w-6 bg-[#26382D]" />
+          <span>CONCLAVE // 2026</span>
+          <span aria-hidden="true" className="h-px w-6 bg-[#26382D]" />
         </motion.div>
 
         <motion.h1
@@ -47,7 +40,7 @@ export default function HeroSection() {
           transition={{ duration: 0.85, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
           className="leading-none font-extralight text-[#EBF2EE] select-none font-robox tracking-[-0.01em]"
           style={{
-            fontSize: "clamp(50px, 11vw, 136px)",
+            fontSize: "clamp(54px, 13vw, 160px)",
             textShadow:
               "0 2px 24px rgba(140, 155, 165, 0.28), 0 0 42px rgba(56, 158, 68, 0.14)",
           }}

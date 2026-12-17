@@ -36,8 +36,12 @@ export default function TicketsSection() {
           className="relative w-full doom-armor-card hover:bg-[#1B2B21] transition-all duration-300 flex flex-col md:flex-row items-stretch select-none"
         >
           <div
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat pointer-events-none opacity-[0.05] filter brightness-[0.3] z-0"
-            style={{ backgroundImage: "url('/images/autonova-bg.png')" }}
+            className="absolute inset-0 pointer-events-none opacity-25 z-0"
+            style={{
+              backgroundImage:
+                "linear-gradient(to right, rgba(38, 56, 45, 0.45) 1px, transparent 1px), linear-gradient(to bottom, rgba(38, 56, 45, 0.45) 1px, transparent 1px)",
+              backgroundSize: "32px 32px",
+            }}
             aria-hidden="true"
           />
 

@@ -3,15 +3,8 @@
 import React, { memo, useCallback, useState } from "react";
 import { Menu, X } from "lucide-react";
 
-const desktopLogos = [
+const partnerLogos = [
   { id: "sb", src: "/images/SB_LOGO.png", alt: "SB Logo" },
-  { id: "ras", src: "/images/IEEE RAS white.png", alt: "IEEE RAS Logo" },
-  { id: "ieee", src: "/images/ieee mb white png.png", alt: "IEEE Logo" },
-];
-
-const mobileLogos = [
-  { id: "sb", src: "/images/SB_LOGO.png", alt: "SB Logo" },
-  { id: "autonova", src: "/images/pwl.png", alt: "AUTONOVA Main Logo" },
   { id: "ras", src: "/images/IEEE RAS white.png", alt: "IEEE RAS Logo" },
   { id: "ieee", src: "/images/ieee mb white png.png", alt: "IEEE Logo" },
 ];
@@ -64,7 +57,7 @@ const Navbar = memo(function Navbar() {
             </span>
 
             <div className="flex items-center gap-3 lg:gap-4 xl:gap-7">
-              {desktopLogos.map((logo) => (
+              {partnerLogos.map((logo) => (
                 <img
                   key={logo.id}
                   src={logo.src}
@@ -75,15 +68,20 @@ const Navbar = memo(function Navbar() {
             </div>
           </div>
 
-          <div className="flex md:hidden flex-1 items-center justify-between pr-4">
-            {mobileLogos.map((logo) => (
-              <img
-                key={logo.id}
-                src={logo.src}
-                alt={logo.alt}
-                className="h-5 w-auto max-w-[20vw] object-contain flex-shrink hover:opacity-75 transition-opacity cursor-pointer"
-              />
-            ))}
+          <div className="flex md:hidden flex-1 items-center justify-between pr-4 gap-2">
+            <span className="text-[#EBF2EE] font-robox font-extralight text-base sm:text-lg leading-none tracking-wider whitespace-nowrap translate-y-[1px]">
+              AUTONOVA
+            </span>
+            <div className="flex items-center gap-3">
+              {partnerLogos.map((logo) => (
+                <img
+                  key={logo.id}
+                  src={logo.src}
+                  alt={logo.alt}
+                  className="h-5 w-auto max-w-[16vw] object-contain flex-shrink hover:opacity-75 transition-opacity cursor-pointer"
+                />
+              ))}
+            </div>
           </div>
 
           <div className="flex-shrink-0 flex items-center justify-end">

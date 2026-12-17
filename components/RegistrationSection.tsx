@@ -1,7 +1,6 @@
 "use client";
 
 import { memo, useRef } from "react";
-import Image from "next/image";
 import { motion, useInView } from "framer-motion";
 
 const passes = [
@@ -63,13 +62,13 @@ const RegistrationSection = memo(function RegistrationSection() {
               }}
               className="w-full doom-armor-card rounded-xl relative overflow-hidden flex flex-col md:flex-row justify-between items-stretch transition-all duration-300 group cursor-pointer font-motivate"
             >
-              <div className="absolute right-[28%] top-1/2 -translate-y-1/2 opacity-[0.04] group-hover:opacity-[0.08] transition-opacity duration-500 z-0 select-none pointer-events-none w-32 h-32">
-                <Image
-                  src="/images/autonova-watermark.png"
-                  alt="Watermark"
-                  fill
-                  className="object-contain"
-                />
+              <div
+                aria-hidden="true"
+                className="absolute right-[28%] top-1/2 -translate-y-1/2 opacity-[0.04] group-hover:opacity-[0.08] transition-opacity duration-500 z-0 select-none pointer-events-none pr-6"
+              >
+                <span className="font-robox font-extralight text-[#EBF2EE] text-3xl sm:text-5xl tracking-widest uppercase whitespace-nowrap">
+                  AUTONOVA
+                </span>
               </div>
 
               <div className="p-6 sm:p-8 flex flex-col justify-between border-b md:border-b-0 md:border-r border-dashed border-[#8C9BA5]/50 relative z-10 flex-1">

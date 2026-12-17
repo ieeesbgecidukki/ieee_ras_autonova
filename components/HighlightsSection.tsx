@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef } from "react";
-import Image from "next/image";
 import { IBM_Plex_Mono } from "next/font/google";
 import { motion, useInView } from "framer-motion";
 
@@ -176,16 +175,12 @@ export default function HighlightsSection() {
 
         <div className="relative">
           <div
-            className="absolute inset-0 flex items-center justify-center pointer-events-none select-none"
+            className="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden"
             aria-hidden="true"
           >
-            <Image
-              src="/images/autonova-watermark.png"
-              alt=""
-              width={480}
-              height={480}
-              className="w-1/2 max-w-sm h-auto object-contain opacity-20"
-            />
+            <span className="font-robox font-extralight text-[#EBF2EE]/[0.04] tracking-[0.06em] leading-none text-6xl sm:text-8xl md:text-[140px] whitespace-nowrap">
+              AUTONOVA
+            </span>
           </div>
 
           <div
