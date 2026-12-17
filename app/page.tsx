@@ -7,6 +7,7 @@ import AboutSection from "@/components/AboutSection";
 import EventsSection from "@/components/EventsSection";
 import RegistrationSection from "@/components/RegistrationSection";
 import Footer from "@/components/Footer";
+import FaqBot from "@/components/FaqBot";
 
 export default function Home() {
   return (
@@ -20,6 +21,7 @@ export default function Home() {
       <EventsSection />
       <RegistrationSection />
       <Footer />
+      <FaqBot />
     </main>
   );
 }
