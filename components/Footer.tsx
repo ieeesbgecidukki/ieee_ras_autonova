@@ -162,7 +162,7 @@ export default function Footer() {
                     rel="noopener noreferrer"
                     className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
                   >
-                    RAS GECI Portal
+                    IEEE RAS SBC GECI
                   </a>
                 </li>
                 <li>
