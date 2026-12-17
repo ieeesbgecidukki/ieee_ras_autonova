@@ -47,7 +47,7 @@ export default function HeroSection() {
           transition={{ duration: 0.85, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
           className="leading-none font-extralight text-[#EBF2EE] select-none font-robox tracking-[-0.01em]"
           style={{
-            fontSize: "clamp(58px, 12.5vw, 156px)",
+            fontSize: "clamp(50px, 11vw, 136px)",
             textShadow:
               "0 2px 24px rgba(140, 155, 165, 0.28), 0 0 42px rgba(56, 158, 68, 0.14)",
           }}
