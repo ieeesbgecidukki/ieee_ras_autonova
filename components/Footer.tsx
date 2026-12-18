@@ -186,7 +186,7 @@ export default function Footer() {
 
           <div className="pt-8 border-t border-[#26382D] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8FA396] tracking-wider uppercase">
             <span>
-              © 2026 AUTONOVA • Organized by IEEE RAS SBC GECI &amp; IEEE SB GEC
+              © 2027 AUTONOVA • Organized by IEEE RAS SBC GECI &amp; IEEE SB GEC
               Idukki
             </span>
             <span>Government Engineering College, Idukki</span>

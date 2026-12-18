@@ -73,11 +73,11 @@ export default function TicketsSection() {
             <div className="grid grid-cols-3 gap-4 pt-6 border-t border-[#26382D] text-[9px] sm:text-xs text-[#8FA396] tracking-wider">
               <div className="space-y-1">
                 <span className="text-[#8FA396] block uppercase font-bold">
-                  SCHEDULE WINDOW
+                  EVENT DATES
                 </span>
                 <span className="text-[#EBF2EE] block font-bold uppercase flex items-center gap-1">
                   <Calendar className="w-3.5 h-3.5 text-[#8C9BA5]" />
-                  2026 EDITION
+                  JAN 8–10, 2027
                 </span>
               </div>
 
@@ -109,7 +109,7 @@ export default function TicketsSection() {
                 STUB IDENTIFIER
               </span>
               <span className="text-[#EC1D24] text-[10px] font-bold tracking-widest block">
-                TKT-ANV-2026-GECI
+                TKT-ANV-2027-GECI
               </span>
             </div>
 

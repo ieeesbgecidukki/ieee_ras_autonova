@@ -30,7 +30,7 @@ export default function HeroSection() {
           className="mb-3 sm:mb-4 inline-flex items-center gap-2.5 font-motivate text-[11px] sm:text-xs uppercase tracking-[0.3em] text-[#8C9BA5]"
         >
           <span aria-hidden="true" className="h-px w-6 bg-[#26382D]" />
-          <span>CONCLAVE // 2026</span>
+          <span>JAN 8, 9 &amp; 10, 2027</span>
           <span aria-hidden="true" className="h-px w-6 bg-[#26382D]" />
         </motion.div>
 

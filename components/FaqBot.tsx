@@ -37,9 +37,9 @@ const faqs: FaqItem[] = [
   },
   {
     id: "venue-contact",
-    question: "Where is the venue and how do I contact you?",
+    question: "When and where is AUTONOVA held?",
     answer:
-      "AUTONOVA takes place at Government Engineering College, Idukki (Painavu, Kerala). Email ieeesb@gecidukki.ac.in or click Contact & Directions below for campus map directions.",
+      "AUTONOVA takes place on January 8, 9 & 10, 2027 at Government Engineering College, Idukki (Painavu, Kerala). Email ieeesb@gecidukki.ac.in or click Contact & Directions below for campus map directions.",
   },
 ];
 

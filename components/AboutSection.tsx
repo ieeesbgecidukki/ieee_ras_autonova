@@ -39,7 +39,7 @@ export default function AboutSection() {
             <div className="w-full max-w-[240px] sm:max-w-[260px] doom-armor-card rounded-xl px-6 py-7 overflow-hidden flex flex-col items-center justify-center text-center gap-3">
               <span className="inline-flex items-center gap-2 font-motivate text-[10px] tracking-[0.25em] uppercase text-[#8FA396]">
                 <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-[#EC1D24]" />
-                EDITION // 2026
+                JAN 8–10 // 2027
               </span>
               <span
                 className="font-robox font-extralight text-xl sm:text-2xl text-[#EBF2EE] tracking-wide leading-none whitespace-nowrap"
