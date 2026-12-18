@@ -21,7 +21,7 @@ const faqs: FaqItem[] = [
     id: "pass-tiers",
     question: "What are the pass tiers and pricing?",
     answer:
-      "Three passes are available: IEEE RAS Member Pass (₹300), IEEE Member Pass (₹350), and Open / Non-IEEE Pass (₹400). Visit the Registration section for tier benefits.",
+      "Early Bird registration is live: IEEE RAS Member Pass ₹349 (regular ₹449), IEEE Member Pass ₹599 (regular ₹699), and Open / Non-IEEE Pass ₹699 (regular ₹799). All passes grant the same event access and include refreshments.",
   },
   {
     id: "who-can-attend",

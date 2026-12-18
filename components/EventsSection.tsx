@@ -41,7 +41,7 @@ const eventCategories: EventCategory[] = [
         time: "1 Day",
         image: "/images/Workshop2.jpg",
         description:
-          "Bridge control theory and aerial autonomy inside a full-stack Robot Operating System (ROS) simulation pipeline.\n\nHosted by IEEE RAS SBC GECI at AUTONOVA, participants build autonomous waypoint missions and flight-stack behaviors using Gazebo and PX4.\n\n• Stack: ROS, Gazebo Physics & PX4 Autopilot\n• Venue: Government Engineering College, Idukki\n• Pass Tiers: RAS ₹300 | IEEE ₹350 | Open ₹400\n• Capacity: 50 Seats",
+          "Bridge control theory and aerial autonomy inside a full-stack Robot Operating System (ROS) simulation pipeline.\n\nHosted by IEEE RAS SBC GECI at AUTONOVA, participants build autonomous waypoint missions and flight-stack behaviors using Gazebo and PX4.\n\n• Stack: ROS, Gazebo Physics & PX4 Autopilot\n• Venue: Government Engineering College, Idukki\n• Early Bird: RAS ₹349 (Reg. ₹449) | IEEE ₹599 (Reg. ₹699) | Non-IEEE ₹699 (Reg. ₹799)\n• Capacity: 50 Seats",
         syllabus: [],
         link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
@@ -51,7 +51,7 @@ const eventCategories: EventCategory[] = [
         time: "1 Day",
         image: "/images/Workshop3.jpeg",
         description:
-          "Architect low-latency wireless sensor nodes and remote telemetry dashboards powered by ESP32 microcontrollers.\n\nWorking in squads of 5, builders wire environmental sensors to an embedded HTTP telemetry dashboard with automated messaging alerts.\n\n• Hardware: Dual-Core ESP32 & Telemetry Sensors\n• Venue: Government Engineering College, Idukki\n• Pass Tiers: RAS ₹300 | IEEE ₹350 | Open ₹400\n• Capacity: 50 Seats",
+          "Architect low-latency wireless sensor nodes and remote telemetry dashboards powered by ESP32 microcontrollers.\n\nWorking in squads of 5, builders wire environmental sensors to an embedded HTTP telemetry dashboard with automated messaging alerts.\n\n• Hardware: Dual-Core ESP32 & Telemetry Sensors\n• Venue: Government Engineering College, Idukki\n• Early Bird: RAS ₹349 (Reg. ₹449) | IEEE ₹599 (Reg. ₹699) | Non-IEEE ₹699 (Reg. ₹799)\n• Capacity: 50 Seats",
         syllabus: [],
         link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
@@ -61,7 +61,7 @@ const eventCategories: EventCategory[] = [
         time: "1 Day",
         image: "/images/Workshop4.jpeg",
         description:
-          "Combine wireless networking with synchronized hardware actuation using the Raspberry Pi Pico W.\n\nDuring this AUTONOVA hands-on lab, teams assemble, multiplex, and wirelessly drive a custom programmable LED matrix from web-based controls.\n\n• Platform: Raspberry Pi Pico W & GPIO Multiplexing\n• Venue: Government Engineering College, Idukki\n• Pass Tiers: RAS ₹300 | IEEE ₹350 | Open ₹400\n• Capacity: 50 Seats",
+          "Combine wireless networking with synchronized hardware actuation using the Raspberry Pi Pico W.\n\nDuring this AUTONOVA hands-on lab, teams assemble, multiplex, and wirelessly drive a custom programmable LED matrix from web-based controls.\n\n• Platform: Raspberry Pi Pico W & GPIO Multiplexing\n• Venue: Government Engineering College, Idukki\n• Early Bird: RAS ₹349 (Reg. ₹449) | IEEE ₹599 (Reg. ₹699) | Non-IEEE ₹699 (Reg. ₹799)\n• Capacity: 50 Seats",
         syllabus: [],
         link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
@@ -71,7 +71,7 @@ const eventCategories: EventCategory[] = [
         time: "1 Day",
         image: "/images/Workshop5.jpg",
         description:
-          "Equip autonomous machines to interpret live visual streams through modern Python computer vision pipelines.\n\nFrom feature extraction to real-time object tracking, gain practical perception skills tailored for competition robots and autonomous navigation.\n\n• Stack: Python Vision Pipelines & Real-Time Tracking\n• Venue: Government Engineering College, Idukki\n• Pass Tiers: RAS ₹300 | IEEE ₹350 | Open ₹400\n• Capacity: 50 Seats",
+          "Equip autonomous machines to interpret live visual streams through modern Python computer vision pipelines.\n\nFrom feature extraction to real-time object tracking, gain practical perception skills tailored for competition robots and autonomous navigation.\n\n• Stack: Python Vision Pipelines & Real-Time Tracking\n• Venue: Government Engineering College, Idukki\n• Early Bird: RAS ₹349 (Reg. ₹449) | IEEE ₹599 (Reg. ₹699) | Non-IEEE ₹699 (Reg. ₹799)\n• Capacity: 50 Seats",
         syllabus: [],
         link: "https://ieee-ras-sbc-geci.vercel.app/",
       },
@@ -81,7 +81,7 @@ const eventCategories: EventCategory[] = [
         time: "1 Day",
         image: "/images/Workshop6.jpg",
         description:
-          "Explore biomechatronics, wearable actuation, and human-centered robotic design for healthcare and rehabilitation.\n\nHosted at AUTONOVA under IEEE RAS SBC GECI, this session examines sensor feedback loops and safe actuator control for assistive robotics.\n\n• Focus: Biomechatronics, Sensing & Assistive Actuation\n• Venue: Government Engineering College, Idukki\n• Pass Tiers: RAS ₹300 | IEEE ₹350 | Open ₹400\n• Capacity: 50 Seats",
+          "Explore biomechatronics, wearable actuation, and human-centered robotic design for healthcare and rehabilitation.\n\nHosted at AUTONOVA under IEEE RAS SBC GECI, this session examines sensor feedback loops and safe actuator control for assistive robotics.\n\n• Focus: Biomechatronics, Sensing & Assistive Actuation\n• Venue: Government Engineering College, Idukki\n• Early Bird: RAS ₹349 (Reg. ₹449) | IEEE ₹599 (Reg. ₹699) | Non-IEEE ₹699 (Reg. ₹799)\n• Capacity: 50 Seats",
         syllabus: [],
         link: "https://ieee-ras-sbc-geci.vercel.app/",
       },

@@ -2,27 +2,34 @@
 
 import { memo, useRef } from "react";
 import { motion, useInView } from "framer-motion";
+import { Coffee } from "lucide-react";
 
 const passes = [
   {
     name: "IEEE RAS MEMBER PASS",
-    price: "₹300",
+    earlyBirdPrice: "₹349",
+    originalPrice: "₹449",
+    badge: "EARLY BIRD • SAVE ₹100",
     tagline: "GEC IDUKKI • PAINAVU, KERALA",
-    benefits: "Grant-subsidized lab kits, arena entry & IEEE RAS credentials",
+    benefits: "Full access to hands-on workshops, sessions, activities & certification",
     serial: "ANV-GECI-0001",
   },
   {
     name: "IEEE MEMBER PASS",
-    price: "₹350",
+    earlyBirdPrice: "₹599",
+    originalPrice: "₹699",
+    badge: "EARLY BIRD • SAVE ₹100",
     tagline: "GEC IDUKKI • PAINAVU, KERALA",
-    benefits: "Hands-on technical labs, keynotes & IEEE SB GECI certification",
+    benefits: "Full access to hands-on workshops, sessions, activities & certification",
     serial: "ANV-GECI-0002",
   },
   {
     name: "OPEN / NON-IEEE PASS",
-    price: "₹400",
+    earlyBirdPrice: "₹699",
+    originalPrice: "₹799",
+    badge: "EARLY BIRD • SAVE ₹100",
     tagline: "GEC IDUKKI • PAINAVU, KERALA",
-    benefits: "Full conclave access to labs, autonomous arena & showcases",
+    benefits: "Full access to hands-on workshops, sessions, activities & certification",
     serial: "ANV-GECI-0003",
   },
 ];
@@ -42,10 +49,26 @@ const RegistrationSection = memo(function RegistrationSection() {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
           transition={{ duration: 0.6 }}
-          className="text-[#EBF2EE] text-4xl sm:text-6xl md:text-8xl font-extralight tracking-tight font-robox text-center mb-20 uppercase"
+          className="text-[#EBF2EE] text-4xl sm:text-6xl md:text-8xl font-extralight tracking-tight font-robox text-center mb-6 uppercase"
         >
           REGISTRATION
         </motion.h2>
+
+        <div className="flex justify-center mb-14">
+          <div className="inline-flex items-center gap-2.5 rounded-full border border-[#26382D] bg-[#111C15] px-4 py-1.5 font-motivate">
+            <span
+              aria-hidden="true"
+              className="w-2 h-2 rounded-full bg-[#EC1D24] animate-pulse shadow-[0_0_8px_rgba(236,29,36,0.85)]"
+            />
+            <span className="text-[11px] sm:text-xs font-bold tracking-[0.2em] uppercase text-[#EBF2EE]">
+              Early Bird Registration Live
+            </span>
+            <span className="text-[#8C9BA5] hidden sm:inline">•</span>
+            <span className="text-[11px] tracking-[0.16em] uppercase text-[#389E44] hidden sm:inline">
+              Discounted Rate Active
+            </span>
+          </div>
+        </div>
 
         <div className="space-y-6">
           {passes.map((pass, index) => (
@@ -85,7 +108,7 @@ const RegistrationSection = memo(function RegistrationSection() {
                           : "bg-[#EC1D24]/12 border border-[#EC1D24]/45 text-[#EC1D24]"
                       }`}
                     >
-                      {index === 0 ? "RECOMMENDED" : "LIMITED SLOTS"}
+                      {pass.badge}
                     </span>
                   </div>
                   <h3 className="text-[#EBF2EE] font-robox text-2xl sm:text-3xl tracking-widest uppercase">
@@ -96,12 +119,29 @@ const RegistrationSection = memo(function RegistrationSection() {
                   </p>
                 </div>
 
-                <div className="flex items-baseline gap-2 mt-8">
-                  <span className="text-4xl sm:text-5xl font-extrabold text-[#EBF2EE]">
-                    {pass.price}
-                  </span>
-                  <span className="text-[9px] text-[#8FA396] tracking-wider">
-                    / GRANT-SUBSIDIZED
+                <div className="flex flex-wrap items-end justify-between gap-4 mt-8">
+                  <div className="flex flex-wrap items-baseline gap-3 leading-none">
+                    <span
+                      className="text-xl sm:text-2xl font-bold leading-none text-[#8FA396]/75 line-through decoration-[#EC1D24]/85 decoration-2"
+                      aria-label={`Original main registration price ${pass.originalPrice}`}
+                    >
+                      {pass.originalPrice}
+                    </span>
+                    <span className="text-4xl sm:text-5xl font-extrabold leading-none text-[#EBF2EE]">
+                      {pass.earlyBirdPrice}
+                    </span>
+                    <span className="text-[10px] leading-none text-[#389E44] font-bold tracking-[0.18em] uppercase">
+                      / EARLY BIRD
+                    </span>
+                  </div>
+
+                  <span className="inline-flex items-center gap-1.5 rounded-sm border border-[#26382D] bg-[#080D0A]/75 px-2.5 py-1.5 text-[10px] leading-none tracking-[0.16em] uppercase text-[#8FA396]">
+                    <Coffee
+                      size={12}
+                      className="text-[#389E44] shrink-0 -translate-y-[0.5px]"
+                      aria-hidden="true"
+                    />
+                    <span className="translate-y-[1px]">Refreshments Provided</span>
                   </span>
                 </div>
               </div>
