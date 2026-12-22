@@ -49,7 +49,7 @@ const RegistrationSection = memo(function RegistrationSection() {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
           transition={{ duration: 0.6 }}
-          className="text-[#EBF2EE] text-4xl sm:text-6xl md:text-8xl font-extralight tracking-tight font-robox text-center mb-6 uppercase"
+          className="text-[#EBF2EE] text-[clamp(20px,8vw,96px)] font-extralight tracking-[-0.02em] sm:tracking-tight font-robox text-center mb-6 uppercase whitespace-nowrap"
         >
           REGISTRATION
         </motion.h2>
@@ -87,9 +87,9 @@ const RegistrationSection = memo(function RegistrationSection() {
             >
               <div
                 aria-hidden="true"
-                className="absolute right-[28%] top-1/2 -translate-y-1/2 opacity-[0.04] group-hover:opacity-[0.08] transition-opacity duration-500 z-0 select-none pointer-events-none pr-6"
+                className="absolute inset-x-0 flex justify-center md:inset-x-auto md:right-[28%] top-1/2 -translate-y-1/2 opacity-[0.04] group-hover:opacity-[0.08] transition-opacity duration-500 z-0 select-none pointer-events-none md:pr-6"
               >
-                <span className="font-robox font-extralight text-[#EBF2EE] text-3xl sm:text-5xl tracking-widest uppercase whitespace-nowrap">
+                <span className="font-robox font-extralight text-[#EBF2EE] text-[clamp(22px,7.5vw,48px)] tracking-[0.04em] sm:tracking-widest uppercase whitespace-nowrap">
                   AUTONOVA
                 </span>
               </div>
