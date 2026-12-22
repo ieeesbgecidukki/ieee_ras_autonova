@@ -85,17 +85,17 @@ const RegistrationSection = memo(function RegistrationSection() {
               }}
               className="w-full doom-armor-card rounded-xl relative overflow-hidden flex flex-col md:flex-row justify-between items-stretch transition-all duration-300 group cursor-pointer font-motivate"
             >
-              <div
-                aria-hidden="true"
-                className="absolute inset-x-0 flex justify-center md:inset-x-auto md:right-[28%] top-1/2 -translate-y-1/2 opacity-[0.04] group-hover:opacity-[0.08] transition-opacity duration-500 z-0 select-none pointer-events-none md:pr-6"
-              >
-                <span className="font-robox font-extralight text-[#EBF2EE] text-[clamp(22px,7.5vw,48px)] tracking-[0.04em] sm:tracking-widest uppercase whitespace-nowrap">
-                  AUTONOVA
-                </span>
-              </div>
+              <div className="p-6 sm:p-8 flex flex-col justify-between border-b md:border-b-0 md:border-r border-dashed border-[#8C9BA5]/50 relative z-10 flex-1 overflow-hidden">
+                <div
+                  aria-hidden="true"
+                  className="absolute inset-0 flex items-center justify-center opacity-[0.04] group-hover:opacity-[0.08] transition-opacity duration-500 z-0 select-none pointer-events-none"
+                >
+                  <span className="font-robox font-extralight text-[#EBF2EE] text-[clamp(22px,6vw,44px)] tracking-[0.06em] uppercase whitespace-nowrap">
+                    AUTONOVA
+                  </span>
+                </div>
 
-              <div className="p-6 sm:p-8 flex flex-col justify-between border-b md:border-b-0 md:border-r border-dashed border-[#8C9BA5]/50 relative z-10 flex-1">
-                <div className="space-y-1">
+                <div className="space-y-1 relative z-10">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="inline-flex items-center gap-2 text-[8px] tracking-[0.25em] text-[#8FA396] uppercase group-hover:text-[#EBF2EE] transition-colors">
                       <span className="w-1.5 h-1.5 rounded-full bg-[#EC1D24] animate-pulse shadow-[0_0_8px_rgba(236,29,36,0.85)]" />
@@ -119,7 +119,7 @@ const RegistrationSection = memo(function RegistrationSection() {
                   </p>
                 </div>
 
-                <div className="flex flex-wrap items-end justify-between gap-4 mt-8">
+                <div className="relative z-10 flex flex-wrap items-end justify-between gap-4 mt-8">
                   <div className="flex flex-wrap items-baseline gap-3 leading-none">
                     <span
                       className="text-xl sm:text-2xl font-bold leading-none text-[#8FA396]/75 line-through decoration-[#EC1D24]/85 decoration-2"
