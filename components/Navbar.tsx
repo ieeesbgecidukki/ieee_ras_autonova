@@ -131,7 +131,7 @@ const Navbar = memo(function Navbar() {
 
       <nav
         aria-label="Mobile Navigation"
-        className="md:hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-32px)] max-w-[360px]"
+        className="md:hidden fixed bottom-[calc(1.25rem+env(safe-area-inset-bottom))] left-1/2 -translate-x-1/2 z-50 w-[calc(100%-32px)] max-w-[360px]"
       >
         <div
           aria-hidden="true"

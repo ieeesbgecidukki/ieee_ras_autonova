@@ -33,7 +33,7 @@ export default function TicketsSection() {
             borderColor: "#389E44",
             boxShadow: "0 0 32px rgba(56, 158, 68, 0.22)",
           }}
-          className="relative w-full doom-armor-card hover:bg-[#1B2B21] transition-all duration-300 flex flex-col md:flex-row items-stretch select-none"
+          className="relative w-full doom-armor-card hover:bg-[#1B2B21] transition-all duration-300 flex flex-col md:flex-row items-stretch select-none overflow-hidden"
         >
           <div
             className="absolute inset-0 pointer-events-none opacity-25 z-0"
@@ -48,7 +48,7 @@ export default function TicketsSection() {
           <div className="hidden md:block absolute -top-3.5 right-[28%] w-7 h-7 bg-[#080D0A] border border-[#26382D] rounded-full z-20" />
           <div className="hidden md:block absolute -bottom-3.5 right-[28%] w-7 h-7 bg-[#080D0A] border border-[#26382D] rounded-full z-20" />
 
-          <div className="flex-1 p-8 sm:p-10 flex flex-col justify-between relative z-10 border-b md:border-b-0 md:border-r border-dashed border-[#8C9BA5]/50">
+          <div className="flex-1 p-5 sm:p-10 flex flex-col justify-between relative z-10 border-b md:border-b-0 md:border-r border-dashed border-[#8C9BA5]/50">
             <div className="flex justify-between items-start gap-4 mb-8">
               <div className="space-y-1">
                 <span className="text-[9px] sm:text-xs text-[#8FA396] tracking-[0.3em] uppercase block font-bold">
@@ -62,21 +62,21 @@ export default function TicketsSection() {
             </div>
 
             <div className="mb-8">
-              <h3 className="text-[#EBF2EE] font-robox text-4xl sm:text-6xl font-extralight tracking-widest leading-none">
+              <h3 className="text-[#EBF2EE] font-robox text-[clamp(22px,7.2vw,60px)] font-extralight tracking-[0.04em] sm:tracking-widest leading-none whitespace-nowrap">
                 AUTONOVA
               </h3>
-              <p className="font-motivate text-[#8FA396] text-sm sm:text-base tracking-[0.25em] uppercase mt-1">
+              <p className="font-motivate text-[#8FA396] text-xs sm:text-base tracking-[0.16em] sm:tracking-[0.25em] uppercase mt-1.5">
                 ROBOTICS &amp; AUTONOMOUS SYSTEMS
               </p>
             </div>
 
-            <div className="grid grid-cols-3 gap-4 pt-6 border-t border-[#26382D] text-[9px] sm:text-xs text-[#8FA396] tracking-wider">
+            <div className="grid grid-cols-3 gap-2 sm:gap-4 pt-6 border-t border-[#26382D] text-[9px] sm:text-xs text-[#8FA396] tracking-wider">
               <div className="space-y-1">
                 <span className="text-[#8FA396] block uppercase font-bold">
                   EVENT DATES
                 </span>
                 <span className="text-[#EBF2EE] block font-bold uppercase flex items-center gap-1">
-                  <Calendar className="w-3.5 h-3.5 text-[#8C9BA5]" />
+                  <Calendar className="w-3.5 h-3.5 shrink-0 text-[#8C9BA5]" />
                   JAN 8–10, 2027
                 </span>
               </div>
@@ -86,7 +86,7 @@ export default function TicketsSection() {
                   CONCLAVE VENUE
                 </span>
                 <span className="text-[#EBF2EE] block font-bold uppercase flex items-center gap-1 truncate">
-                  <MapPin className="w-3.5 h-3.5 text-[#8C9BA5]" />
+                  <MapPin className="w-3.5 h-3.5 shrink-0 text-[#8C9BA5]" />
                   GEC IDUKKI
                 </span>
               </div>
@@ -96,14 +96,14 @@ export default function TicketsSection() {
                   ADMISSION TYPE
                 </span>
                 <span className="text-[#EC1D24] block font-bold uppercase flex items-center gap-1">
-                  <Zap className="w-3.5 h-3.5 text-[#EC1D24] animate-pulse" />
+                  <Zap className="w-3.5 h-3.5 shrink-0 text-[#EC1D24] animate-pulse" />
                   ALL-ACCESS PASS
                 </span>
               </div>
             </div>
           </div>
 
-          <div className="w-full md:w-[28%] p-8 flex flex-col justify-between items-center text-center relative z-10 bg-[#080D0A]/45">
+          <div className="w-full md:w-[28%] p-6 sm:p-8 flex flex-col justify-between items-center text-center relative z-10 bg-[#080D0A]/45">
             <div className="space-y-1 mb-6">
               <span className="text-[8px] text-[#8FA396] tracking-widest block uppercase font-bold">
                 STUB IDENTIFIER
@@ -113,7 +113,7 @@ export default function TicketsSection() {
               </span>
             </div>
 
-            <div className="w-full max-w-[150px] md:max-w-none px-4 flex flex-col items-center gap-2 mb-6">
+            <div className="w-full max-w-[190px] md:max-w-none px-4 flex flex-col items-center gap-2 mb-6">
               <div className="h-16 w-full flex items-stretch gap-[1.5px] bg-[#080D0A]/60 px-2 rounded-sm overflow-hidden border border-[#26382D]">
                 {Array.from({ length: 32 }).map((_, i) => (
                   <div
@@ -128,7 +128,7 @@ export default function TicketsSection() {
                   />
                 ))}
               </div>
-              <span className="text-[8px] text-[#8FA396] tracking-[0.3em] block uppercase">
+              <span className="text-[8px] text-[#8FA396] tracking-[0.26em] sm:tracking-[0.3em] block uppercase whitespace-nowrap">
                 AUTONOVA-RAS-GECI
               </span>
             </div>
