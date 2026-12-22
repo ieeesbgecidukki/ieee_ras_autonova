@@ -32,6 +32,20 @@ const Navbar = memo(function Navbar() {
   const [activeId, setActiveId] = useState("home");
 
   useEffect(() => {
+    if ("scrollRestoration" in window.history) {
+      window.history.scrollRestoration = "manual";
+    }
+    if (window.location.hash) {
+      window.history.replaceState(
+        null,
+        "",
+        window.location.pathname + window.location.search
+      );
+    }
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, []);
+
+  useEffect(() => {
     const sectionIds = ["home", "about", "events", "registration"];
     const elements = sectionIds
       .map((id) => document.getElementById(id))
