@@ -178,7 +178,7 @@ export default function HighlightsSection() {
             className="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden"
             aria-hidden="true"
           >
-            <span className="font-robox font-extralight text-[#EBF2EE]/[0.04] tracking-[0.06em] leading-none text-6xl sm:text-8xl md:text-[140px] whitespace-nowrap">
+            <span className="font-robox font-extralight text-[#EBF2EE]/[0.04] tracking-[0.02em] sm:tracking-[0.06em] leading-none text-[clamp(26px,9.6vw,140px)] whitespace-nowrap">
               AUTONOVA
             </span>
           </div>
