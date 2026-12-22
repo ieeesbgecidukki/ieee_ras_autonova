@@ -12,7 +12,7 @@ const passes = [
     badge: "EARLY BIRD • SAVE ₹100",
     tagline: "JAN 8–10, 2027 • GEC IDUKKI",
     benefits: "Full access to hands-on workshops, sessions, activities & certification",
-    serial: "ANV-GECI-0001",
+    serial: "IDK-GECI-0001",
   },
   {
     name: "IEEE MEMBER PASS",
@@ -21,7 +21,7 @@ const passes = [
     badge: "EARLY BIRD • SAVE ₹100",
     tagline: "JAN 8–10, 2027 • GEC IDUKKI",
     benefits: "Full access to hands-on workshops, sessions, activities & certification",
-    serial: "ANV-GECI-0002",
+    serial: "IDK-GECI-0002",
   },
   {
     name: "OPEN / NON-IEEE PASS",
@@ -30,7 +30,7 @@ const passes = [
     badge: "EARLY BIRD • SAVE ₹100",
     tagline: "JAN 8–10, 2027 • GEC IDUKKI",
     benefits: "Full access to hands-on workshops, sessions, activities & certification",
-    serial: "ANV-GECI-0003",
+    serial: "IDK-GECI-0003",
   },
 ];
 
