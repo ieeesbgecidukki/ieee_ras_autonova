@@ -77,10 +77,10 @@ const Navbar = memo(function Navbar() {
         <nav
           aria-label="Primary Navigation"
           style={liquidGlassStyle}
-          className="w-full rounded-full px-5 sm:px-6 lg:px-8"
+          className="hidden md:block w-full rounded-full px-5 sm:px-6 lg:px-8"
         >
           <div className="flex justify-between items-center h-14 w-full gap-4">
-            <div className="hidden md:flex items-center gap-3 lg:gap-4 xl:gap-7">
+            <div className="flex items-center gap-3 lg:gap-4 xl:gap-7">
               <span className="text-[#EBF2EE] font-robox font-extralight text-xl lg:text-[28px] leading-none tracking-wider whitespace-nowrap translate-y-[2px] lg:translate-y-[3px]">
                 AUTONOVA
               </span>
@@ -97,23 +97,7 @@ const Navbar = memo(function Navbar() {
               </div>
             </div>
 
-            <div className="flex md:hidden flex-1 items-center justify-between gap-2">
-              <span className="text-[#EBF2EE] font-robox font-extralight text-base sm:text-lg leading-none tracking-wider whitespace-nowrap translate-y-[1px]">
-                AUTONOVA
-              </span>
-              <div className="flex items-center gap-3">
-                {partnerLogos.map((logo) => (
-                  <img
-                    key={logo.id}
-                    src={logo.src}
-                    alt={logo.alt}
-                    className="h-5 w-auto max-w-[16vw] object-contain flex-shrink hover:opacity-75 transition-opacity cursor-pointer"
-                  />
-                ))}
-              </div>
-            </div>
-
-            <div className="hidden md:flex flex-shrink-0 items-center justify-end gap-3 lg:gap-4 xl:gap-6">
+            <div className="flex flex-shrink-0 items-center justify-end gap-3 lg:gap-4 xl:gap-6">
               {navLinks.map((link) => (
                 <a
                   key={link.label}
@@ -127,6 +111,31 @@ const Navbar = memo(function Navbar() {
             </div>
           </div>
         </nav>
+
+        <div className="flex md:hidden items-center justify-between gap-2 w-full">
+          <div
+            style={liquidGlassStyle}
+            className="h-11 px-4 rounded-full flex items-center shrink-0"
+          >
+            <span className="text-[#EBF2EE] font-robox font-extralight text-sm sm:text-base leading-none tracking-wider whitespace-nowrap translate-y-[1px]">
+              AUTONOVA
+            </span>
+          </div>
+
+          <div
+            style={liquidGlassStyle}
+            className="h-11 px-3.5 rounded-full flex items-center gap-2.5 shrink-0"
+          >
+            {partnerLogos.map((logo) => (
+              <img
+                key={logo.id}
+                src={logo.src}
+                alt={logo.alt}
+                className="h-[18px] w-auto max-w-[16vw] object-contain flex-shrink hover:opacity-75 transition-opacity cursor-pointer"
+              />
+            ))}
+          </div>
+        </div>
       </header>
 
       <nav
