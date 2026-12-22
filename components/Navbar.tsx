@@ -113,14 +113,17 @@ const Navbar = memo(function Navbar() {
         </nav>
 
         <div className="flex md:hidden items-center justify-between gap-2 w-full">
-          <div
+          <a
+            href="#home"
+            aria-label="Go to home"
+            onClick={() => setActiveId("home")}
             style={liquidGlassStyle}
-            className="h-11 px-4 rounded-full flex items-center shrink-0"
+            className="h-11 px-4 rounded-full flex items-center shrink-0 cursor-pointer active:scale-95 transition-transform focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#389E44]"
           >
             <span className="text-[#EBF2EE] font-robox font-extralight text-sm sm:text-base leading-none tracking-wider whitespace-nowrap translate-y-[1px]">
               AUTONOVA
             </span>
-          </div>
+          </a>
 
           <div
             style={liquidGlassStyle}
