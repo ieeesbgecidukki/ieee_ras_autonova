@@ -80,7 +80,7 @@ const FaqBot = memo(function FaqBot() {
   return (
     <div
       ref={containerRef}
-      className="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-[60] flex flex-col items-end gap-3"
+      className="fixed bottom-24 right-5 md:bottom-6 md:right-6 z-[60] flex flex-col items-end gap-3"
     >
       <AnimatePresence>
         {isOpen && (
