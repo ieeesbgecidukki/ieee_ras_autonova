@@ -7,7 +7,7 @@ export default function AboutSection() {
       className="bg-[#080D0A] py-24 sm:py-32 px-6 sm:px-10 lg:px-16 border-t border-[#26382D]"
     >
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-5xl sm:text-6xl font-robox font-extralight tracking-widest text-[#EBF2EE] uppercase text-center mb-16">
+        <h2 className="text-[clamp(28px,9vw,60px)] font-robox font-extralight tracking-[0.06em] sm:tracking-widest text-[#EBF2EE] uppercase text-center mb-12 sm:mb-16 whitespace-nowrap">
           ABOUT US
         </h2>
 
