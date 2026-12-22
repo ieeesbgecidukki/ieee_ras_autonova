@@ -27,12 +27,6 @@ export default function AboutSection() {
               distinguished technical lectures, and deep embedded-engineering
               immersion for aspiring roboticists.
             </p>
-            <a
-              href="#events"
-              className="inline-block doom-cta mt-4 px-6 py-2.5 font-bold font-motivate tracking-widest uppercase cursor-pointer text-sm rounded-none"
-            >
-              Download Event Dossier
-            </a>
           </div>
 
           <div className="w-full lg:w-auto flex-shrink-0 flex justify-center lg:justify-end items-start lg:pt-2">
