@@ -128,16 +128,6 @@ export default function Footer() {
                   </a>
                 </li>
                 <li>
-                  <a
-                    href="https://www.instagram.com/ieeeraskc"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[#8FA396] hover:text-[#389E44] transition duration-300 text-sm uppercase tracking-wider"
-                  >
-                    IEEE RAS Kerala Chapter
-                  </a>
-                </li>
-                <li>
                   <span className="text-[#8FA396] text-sm uppercase tracking-wider">
                     GEC Idukki
                   </span>
